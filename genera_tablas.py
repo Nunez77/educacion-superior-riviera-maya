@@ -113,8 +113,9 @@ def fila_dem(rot, v):
     return [rot, f0(l), f0(s), f0(n), f0(na), pct(na, s), f0(lv), pct(lv, l)]
 
 
-CD = ['Lugares ofrecidos', 'Solicitudes', 'Primer ingreso', 'Solicitudes no admitidas', '% no admitidas',
-      'Lugares sin cubrir', '% sin cubrir']
+# Rótulos del 3-dic-2026 (Fernando): la ANUIES no registra admitidos; no_admitidos = solicitudes - nuevo ingreso.
+CD = ['Lugares ofrecidos', 'Solicitudes', 'Primer ingreso', 'Solicitudes que no terminaron en inscripción',
+      '% que no terminaron en inscripción', 'Lugares de nuevo ingreso sin cubrir', '% de lugares sin cubrir']
 riv = lambda r: r['municipio'] in RIVIERA
 can = lambda r: r['municipio'] == 'Benito Juárez'
 ciclos = suma(riv, lambda r: r['ciclo'])

@@ -39,6 +39,10 @@ Los TSV que escribe el script son, celda por celda, los CSV de `data/`.
 ## Notas de método
 
 - **Solicitudes no son personas.** Quien solicita en varios programas cuenta una vez en cada uno.
+- **La ANUIES no registra admitidos.** «Solicitudes que no terminaron en inscripción» son solicitudes de nuevo ingreso
+  menos nuevo ingreso (`SNI - NI`), por programa y ciclo: incluyen a quien fue aceptado y no se inscribió. «Lugares de
+  nuevo ingreso sin cubrir» son lugares ofertados menos nuevo ingreso (`LO_REAL - NI`). Las dos valen cero si el nuevo
+  ingreso es mayor.
 - Se excluyen los registros sin convocatoria y los que reportan las mismas solicitudes que lugares con un
   primer ingreso menor (570 registros), como en `insumos/demanda_oferta.py`.
 - Tulum no registra programas en el anuario en 2020-2021.
