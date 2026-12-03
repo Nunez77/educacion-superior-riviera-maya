@@ -39,6 +39,18 @@ riv_no_adm_2025,5.8 %
 riv_sin_cubrir_2025,17.9 %
 riv_no_adm_abs_2020,"3,501"
 riv_una_inst_2020,"3,099"
+riv_no_adm_2020,68.5 %
+riv_sin_cubrir_2020,26.5 %
+riv_no_adm_2021,18.0 %
+riv_sin_cubrir_2021,23.4 %
+riv_no_adm_2022,8.9 %
+riv_sin_cubrir_2022,17.0 %
+riv_no_adm_2023,6.8 %
+riv_sin_cubrir_2023,25.2 %
+riv_no_adm_2024,9.0 %
+riv_sin_cubrir_2024,12.8 %
+riv_no_adm_2025,5.8 %
+riv_sin_cubrir_2025,17.9 %
 riv_an_sin_cubrir,"1,539"
 riv_an_pct_no_adm,30.9 %
 riv_an_pct_sin,24.4 %
@@ -58,15 +70,20 @@ datos_sin,367
 datos_lug,888
 pub_2020,19%
 pub_2025,27%
+no_espec_casos,11
+suprimidas_n30,1
 can_ocup,96.5%
 can_inf,19.4%
 nac_inf,28.4%
-med_can,"$15,000"
-med_nac,"$12,900"
-med30_can,"$15,000"
+med_can,"$15,113"
+med_nac,"$13,181"
+med30_can,"$15,543"
 med30_nac,"$14,000"
-med30_serv_can,"$15,000"
-med30_serv_nac,"$12,040"
+med30_ah_can,"$16,951"
+med30_ah_nac,"$12,997"
+med30_serv_can,"$15,113"
+med30_serv_nac,"$12,590"
+inpc_2026t3,145.5687
 sin_monto,39%
 no_espec,10%
 solo_rango,29%
@@ -74,7 +91,7 @@ enf_ocup,98.4%
 enf_inf,16.9%
 enf_inf_nac,29.6%
 enf_30h,89.5%
-enf_med,"$14,000"
+enf_med,"$14,106"
 enf_casos_ing,101
 enf_gen,245
 enf_esp,6

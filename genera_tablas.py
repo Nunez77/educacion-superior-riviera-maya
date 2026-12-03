@@ -3,6 +3,8 @@
 INSUMOS: insumos/*.csv, copias de /opt/carreras/salidas/ del VPS bajadas el 3-dic-2026 y selladas en
 insumos/SHA256SUMS.txt (hashes iguales a los del VPS, ver vps_sha256_20261203.txt). Cada insumo se verifica contra
 el sello antes de leerse; si no cuadra, aborta.
+Corrección del 3-dic-2026: más enoe_ingreso_real_2026t3.csv, inpc_trimestral_enoe_2024t4_2026t3.csv y su script
+enoe_ingreso_real.py (VPS), y el zip del INPC del INEGI que ese script lee (hashes en vps_sha256_20261203_correccion.txt).
 
 DECISIONES
   1. Riviera Maya = Playa del Carmen (Solidaridad en la fuente), Puerto Morelos y Tulum. Cancún = Benito Juárez en
@@ -132,6 +134,8 @@ for r in pc:
     if riv(r) and r['ciclo'] == '2020-2021':
         inst20[r['institucion']] += int(r['no_admitidos'])
 cifra('riv_una_inst_2020', f0(max(inst20.values())))
+for c in sorted(ciclos):   # serie anual (corrección del 3-dic-2026: la sección abre con 2025-2026 y la serie)
+    cifra(f'riv_no_adm_{c[:4]}', pct(ciclos[c][3], ciclos[c][0])); cifra(f'riv_sin_cubrir_{c[:4]}', pct(ciclos[c][4], ciclos[c][1]))
 
 
 def tabla_campos(filtro, nombre):
@@ -177,26 +181,59 @@ can_lic = {r['campo_amplio']: r for r in lee('enoe_cancun_campo_amplio_lic_o_mas
 nac_lic = {r['campo']: r for r in lee('enoe_nacional_lic_campo_amplio.csv')}
 L, H30 = 'licenciatura o más', 'ocupados 30 h o más, ingreso positivo (IMCO)'
 pesos = lambda x: f'${float(x):,.0f}'
+# Corrección del 3-dic-2026 (Fernando): medianas en pesos del tercer trimestre de 2026 (enoe_ingreso_real.py del VPS:
+# cada ingreso deflactado con el INPC promedio de su trimestre antes de la mediana); mediana de Cancún suprimida con
+# menos de 30 casos con ingreso («n < 30»); fuera la fila «No especificado». Antes de usar las reales se comprueba que
+# la mediana nominal de ese script reproduce, grupo por grupo, la de enoe_comparativo.py y enoe_enfermeria.py.
+MIN_N = 30
+REAL = {(r['universo'], r['ambito'], r['grupo']): r for r in lee('enoe_ingreso_real_2026t3.csv')}
+U_REAL = {L: 'licenciatura o más', H30: 'ocupados 30 h o más, ingreso positivo'}
+cot = 0
+for (u, c), r in comp.items():
+    g = 'Todos los campos' if c == 'TOTAL' else c
+    for amb, pre in (('Cancún', 'cancun'), ('Nacional', 'nacional')):
+        x = REAL[(U_REAL[u], amb, g)]
+        if float(x['mediana_nominal']) != float(r[f'{pre}_ingreso_mensual_mediana']) or int(x['casos_con_ingreso']) != int(float(r[f'{pre}_casos_con_ingreso'])):
+            sys.exit(f'ABORTA la mediana nominal de enoe_ingreso_real.py no reproduce la publicada: {u} · {amb} · {g}')
+        cot += 1
+real = lambda u, amb, g: int(REAL[(U_REAL[u], amb, g)]['mediana_pesos_2026t3'])
+n_can = lambda u, g: int(REAL[(U_REAL[u], 'Cancún', g)]['casos_con_ingreso'])
 t6 = [['Campo amplio de formación', 'Casos en muestra, Cancún', 'Casos con ingreso declarado, Cancún',
        'Ingreso mensual mediano, Cancún', 'Ingreso mensual mediano, nacional', 'Tasa de ocupación, Cancún',
        'Informalidad, Cancún', 'Informalidad, nacional', 'Sin monto de ingreso, Cancún', 'Menos de 100 casos con ingreso']]
-orden = [k for (u, k) in comp if u == L and k != 'TOTAL']
+orden = [k for (u, k) in comp if u == L and k not in ('TOTAL', 'No especificado')]
+if len(orden) != 10:
+    sys.exit('ABORTA se esperaban diez campos especificados')
 for c in orden + ['TOTAL']:
     r = comp[(L, c)]
+    g = 'Todos los campos' if c == 'TOTAL' else c
     cl = can_lic['Total licenciatura o más' if c == 'TOTAL' else c]
     nl = nac_lic['TOTAL' if c == 'TOTAL' else c]
-    t6.append(['Todos los campos' if c == 'TOTAL' else c, f0(float(r['cancun_casos_muestra'])), f0(float(r['cancun_casos_con_ingreso'])),
-               pesos(r['cancun_ingreso_mensual_mediana']), pesos(r['nacional_ingreso_mensual_mediana']),
+    t6.append([g, f0(float(r['cancun_casos_muestra'])), f0(float(r['cancun_casos_con_ingreso'])),
+               pesos(real(L, 'Cancún', g)) if n_can(L, g) >= MIN_N else 'n < 30', pesos(real(L, 'Nacional', g)),
                f"{float(cl['tasa_ocupacion']) * 100:.1f} %", f"{float(cl['tasa_informalidad']) * 100:.1f} %",
                f"{float(nl['tasa_informalidad_pct']):.1f} %", f"{float(r['cancun_pct_ocupados_sin_monto_declarado']):.1f} %",
                'sí' if r['cancun_ingreso_menos_de_100_casos'] == 'True' else 'no'])
 escribe('t6_enoe_profesionistas_cancun.tsv', t6)
+cifra('no_espec_casos', f0(float(comp[(L, 'No especificado')]['cancun_casos_muestra'])))
+cifra('suprimidas_n30', f0(sum(n_can(L, c) < MIN_N for c in orden)))
 T = can_lic['Total licenciatura o más']
 cifra('can_ocup', f"{float(T['tasa_ocupacion']) * 100:.1f}%"); cifra('can_inf', f"{float(T['tasa_informalidad']) * 100:.1f}%")
 cifra('nac_inf', f"{float(nac_lic['TOTAL']['tasa_informalidad_pct']):.1f}%")
-cifra('med_can', pesos(comp[(L, 'TOTAL')]['cancun_ingreso_mensual_mediana'])); cifra('med_nac', pesos(comp[(L, 'TOTAL')]['nacional_ingreso_mensual_mediana']))
-cifra('med30_can', pesos(comp[(H30, 'TOTAL')]['cancun_ingreso_mensual_mediana'])); cifra('med30_nac', pesos(comp[(H30, 'TOTAL')]['nacional_ingreso_mensual_mediana']))
-cifra('med30_serv_can', pesos(comp[(H30, 'Servicios')]['cancun_ingreso_mensual_mediana'])); cifra('med30_serv_nac', pesos(comp[(H30, 'Servicios')]['nacional_ingreso_mensual_mediana']))
+cifra('med_can', pesos(real(L, 'Cancún', 'Todos los campos'))); cifra('med_nac', pesos(real(L, 'Nacional', 'Todos los campos')))
+cifra('med30_can', pesos(real(H30, 'Cancún', 'Todos los campos'))); cifra('med30_nac', pesos(real(H30, 'Nacional', 'Todos los campos')))
+# «El campo con mayor diferencia frente al país», con jornada de 30 horas o más: cociente de las medianas reales entre
+# los campos especificados con 30 casos o más con ingreso en Cancún. Lo dice el cálculo, no se elige.
+cand = [c for c in orden if n_can(H30, c) >= MIN_N]
+mayor = max(cand, key=lambda c: real(H30, 'Cancún', c) / real(H30, 'Nacional', c))
+if mayor != AH:
+    sys.exit(f'ABORTA el campo con mayor diferencia frente al país ya no es Artes y humanidades: {mayor}')
+if max(cand, key=lambda c: real(H30, 'Cancún', c) - real(H30, 'Nacional', c)) != AH:
+    sys.exit('ABORTA en pesos de diferencia el mayor no es Artes y humanidades')
+cifra('med30_ah_can', pesos(real(H30, 'Cancún', AH))); cifra('med30_ah_nac', pesos(real(H30, 'Nacional', AH)))
+cifra('med30_serv_can', pesos(real(H30, 'Cancún', 'Servicios'))); cifra('med30_serv_nac', pesos(real(H30, 'Nacional', 'Servicios')))
+inpc_t = {r['periodo']: r for r in lee('inpc_trimestral_enoe_2024t4_2026t3.csv')}
+cifra('inpc_2026t3', f"{float(inpc_t['2026T3']['inpc_promedio_trimestre']):.4f}")
 cifra('sin_monto', f"{round(float(T['pct_sin_ingreso_declarado']) * 100)}%")
 cifra('no_espec', f"{round(float(T['pct_ingreso_no_especificado']) * 100)}%"); cifra('solo_rango', f"{round(float(T['pct_solo_rango_salario_minimo']) * 100)}%")
 enf_e = {(r['ambito'], r['version']): r for r in lee('enoe_enfermeria_cancun_nacional.csv')}
@@ -204,7 +241,11 @@ E = enf_e[('Cancún', 'licenciatura o más')]
 cifra('enf_ocup', f"{E['tasa_ocupacion_pct']}%"); cifra('enf_inf', f"{E['tasa_informalidad_pct']}%")
 cifra('enf_inf_nac', f"{enf_e[('Nacional', 'licenciatura o más')]['tasa_informalidad_pct']}%")
 cifra('enf_30h', f"{enf_e[('Cancún', 'ocupados 30 h o más, ingreso positivo')]['pct_ocupados_con_30h_o_mas']}%")
-cifra('enf_med', pesos(E['ingreso_mensual_mediana'])); cifra('enf_casos_ing', E['casos_con_ingreso'])
+RE = REAL[('licenciatura o más', 'Cancún', 'Enfermería')]
+if float(RE['mediana_nominal']) != float(E['ingreso_mensual_mediana']) or int(RE['casos_con_ingreso']) != int(float(E['casos_con_ingreso'])):
+    sys.exit('ABORTA la mediana nominal de Enfermería en enoe_ingreso_real.py no reproduce la de enoe_enfermeria.py')
+cifra('enf_med', pesos(RE['mediana_pesos_2026t3'])); cifra('enf_casos_ing', E['casos_con_ingreso'])
+print(f'medianas nominales cotejadas: {cot + 1} de {cot + 1}')
 det = lee('enoe_cancun_campo_detallado_lic_o_mas.csv')
 gen = sum(int(r['casos_muestra']) for r in det if r['campo_detallado'] == 'Enfermería general y obstetricia')
 esp = sum(int(r['casos_muestra']) for r in det if 'enfermería' in r['campo_detallado'].lower() and r['campo_detallado'] != 'Enfermería general y obstetricia')

@@ -43,6 +43,13 @@ Los TSV que escribe el script son, celda por celda, los CSV de `data/`.
   primer ingreso menor (570 registros), como en `insumos/demanda_oferta.py`.
 - Tulum no registra programas en el anuario en 2020-2021.
 - La ENOE no da resultados de Playa del Carmen: las cifras de empleo son de Cancún (ciudad autorrepresentada 41).
+- **Ingresos en pesos del tercer trimestre de 2026** (corrección del 3-dic-2026). Cada ingreso de la ENOE se ajusta
+  por la variación del INPC general del INEGI entre el promedio de su trimestre y el del tercer trimestre de 2026, y la
+  mediana se calcula sobre el ingreso ya deflactado, en Cancún y en el total nacional por igual
+  (`insumos/enoe_ingreso_real.py`, con el INPC en `insumos/conjunto_de_datos_inpc_indicador_mensual_csv.zip`).
+  `genera_tablas.py` comprueba que la mediana nominal de ese script reproduce la publicada antes de usar la real.
+- La mediana de Cancún no se publica con menos de 30 casos con ingreso (`n < 30`). La fila «No especificado» (11
+  casos) no va en `t6`; esos casos sí cuentan en «Todos los campos».
 - DENUE: las variaciones son diferencias entre cortes, no aperturas ni cierres.
 
 ## Licencias
