@@ -1,0 +1,5 @@
+ambito,version,casos_muestra,casos_ocupados,casos_con_ingreso,poblacion_prom_8t,tasa_ocupacion_pct,pct_ocupados_con_30h_o_mas,tasa_informalidad_pct,ingreso_mensual_mediana,ingreso_mensual_promedio,pct_ocupados_sin_monto_declarado,aviso
+Cancún,licenciatura o más,251,155,101,5389,98.4,,16.9,14000.0,15207.0,31.9,
+Cancún,"ocupados 30 h o más, ingreso positivo",135,135,84,2980,,89.5,14.1,,,,menos de 100 casos con ingreso: solo ocupación e informalidad
+Nacional,licenciatura o más,26484,17725,10740,876771,97.3,,29.6,12900.0,13809.0,39.0,
+Nacional,"ocupados 30 h o más, ingreso positivo",14445,14445,8583,482961,,82.3,22.9,14000.0,14720.0,41.1,

@@ -1,0 +1,13 @@
+campo_cod,campo,casos_muestra,casos_ocupados,casos_con_ingreso,poblacion_prom_8t,ocupados_prom_8t,tasa_informalidad_pct,ingreso_mensual_promedio,ingreso_mensual_mediana,pct_ocupados_ingreso_no_especificado,pct_ocupados_ingreso_solo_rango,pct_ocupados_sin_monto_declarado,pct_ocupados_sin_pago,menos_de_100_casos,ingreso_menos_de_100_casos
+01,Educación,241.0,241.0,148.0,5662.0,5662.0,14.5,15820.0,14000.0,9.4,20.9,30.3,2.7,False,False
+02,Artes y humanidades,214.0,214.0,133.0,4776.0,4776.0,13.4,20039.0,16800.0,11.6,26.0,37.6,0.3,False,False
+03,Ciencias sociales y derecho,849.0,849.0,490.0,19473.0,19473.0,17.8,18260.0,15050.0,11.2,31.5,42.8,0.5,False,False
+04,Administración y negocios,1680.0,1680.0,1003.0,37877.0,37877.0,12.9,17577.0,15000.0,10.5,29.6,40.0,0.8,False,False
+05,"Ciencias naturales, matemáticas y estadística",72.0,72.0,46.0,1564.0,1564.0,25.7,15972.0,15000.0,7.2,23.6,30.8,3.7,True,True
+06,Tecnologías de la información y la comunicación,431.0,431.0,269.0,9793.0,9793.0,11.5,19081.0,16000.0,11.9,28.5,40.3,0.2,False,False
+07,"Ingeniería, manufactura y construcción",571.0,571.0,352.0,12798.0,12798.0,16.5,20273.0,16000.0,11.1,28.8,39.9,1.7,False,False
+08,Agronomía y veterinaria,31.0,31.0,22.0,640.0,640.0,10.5,15726.0,15000.0,16.0,14.8,30.9,0.0,True,True
+09,Ciencias de la salud,342.0,342.0,197.0,8091.0,8091.0,18.6,21821.0,15000.0,10.1,28.8,38.9,3.3,False,False
+10,Servicios,457.0,457.0,297.0,9684.0,9684.0,12.6,16043.0,15000.0,7.9,26.0,33.9,0.8,False,False
+99,No especificado,5.0,5.0,2.0,68.0,68.0,33.6,31271.0,20000.0,33.3,33.6,66.9,0.0,True,True
+,TOTAL,4893.0,4893.0,2959.0,110428.0,110428.0,14.7,18260.0,15000.0,10.5,28.6,39.1,1.1,False,False

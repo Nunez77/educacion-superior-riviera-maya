@@ -1,0 +1,105 @@
+cve_campo,campo_amplio,campo_detallado,casos_muestra,aviso_muestra,casos_ocupados,casos_con_ingreso,aviso_ingreso,poblacion_promedio,pea_promedio,ocupados_promedio,tasa_ocupacion,tasa_participacion,tasa_informalidad,ingreso_mensual_promedio,ingreso_promedio_sin_estudiantes,pct_sin_ingreso_declarado,pct_solo_rango_salario_minimo,pct_ingreso_no_especificado,pct_no_recibe_ingresos
+042100,Administración y negocios,Administración de empresas,1018,"",774,459,"",22150.0,17457.0,16987.0,0.9731,0.7881,0.1581,16941.0,17357.0,0.3997,0.2933,0.1064,0.0086
+033100,Ciencias sociales y derecho,Derecho,666,"",525,291,"",14992.0,12243.0,11916.0,0.9733,0.8166,0.2058,19293.0,19565.0,0.4386,0.3282,0.1104,0.0092
+041400,Administración y negocios,Contabilidad y fiscalización,625,"",438,251,"",14023.0,9917.0,9652.0,0.9733,0.7072,0.1467,16804.0,17196.0,0.3975,0.3184,0.0791,0.0137
+101600,Servicios,Hospitalidad y turismo,377,"",262,164,"",8153.0,6111.0,5800.0,0.9491,0.7496,0.1742,16435.0,16683.0,0.3629,0.2974,0.0654,0.0146
+061300,Tecnologías de la información y la comunicación,Desarrollo de software,339,"",259,158,"",7303.0,6032.0,5615.0,0.9308,0.826,0.1505,15463.0,15465.0,0.425,0.2953,0.1297,
+031100,Ciencias sociales y derecho,Psicología,336,"",241,145,"",7835.0,6056.0,5811.0,0.9594,0.773,0.2649,14624.0,14504.0,0.3999,0.2999,0.0999,0.0041
+101500,Servicios,Gastronomía y servicios de alimentos,271,"",210,134,"",5542.0,4387.0,4222.0,0.9624,0.7915,0.1665,15110.0,15307.0,0.3374,0.2478,0.0895,0.0109
+092100,Ciencias de la salud,Enfermería general y obstetricia,245,"",149,96,ingreso con menos de 100 casos,5249.0,3243.0,3188.0,0.9831,0.6178,0.1763,15192.0,15804.0,0.3246,0.2604,0.0642,0.014
+041200,Administración y negocios,Mercadotecnia y publicidad,243,"",166,86,ingreso con menos de 100 casos,5919.0,4362.0,4164.0,0.9547,0.7369,0.2355,20735.0,21242.0,0.4982,0.3627,0.1354,0.0256
+041100,Administración y negocios,Negocios y comercio,229,"",163,102,"",5475.0,4079.0,3848.0,0.9434,0.7451,0.1413,16020.0,16444.0,0.3493,0.2482,0.1011,0.0079
+042000,Administración y negocios,Planes multidisciplinarios o generales del campo de administración y gestión,202,"",146,81,ingreso con menos de 100 casos,4596.0,3226.0,3199.0,0.9914,0.702,0.2176,17965.0,18813.0,0.482,0.3364,0.1456,0.0041
+073200,"Ingeniería, manufactura y construcción",Construcción e ingeniería civil,186,"",133,71,ingreso con menos de 100 casos,4044.0,2982.0,2953.0,0.9902,0.7375,0.2567,17148.0,18095.0,0.4979,0.3829,0.115,0.0502
+073100,"Ingeniería, manufactura y construcción",Arquitectura y urbanismo,174,"",119,68,ingreso con menos de 100 casos,4018.0,2922.0,2819.0,0.965,0.727,0.1922,24317.0,25018.0,0.4361,0.3147,0.1213,0.0089
+071300,"Ingeniería, manufactura y construcción","Electrónica, automatización y aplicaciones de la mecánica-eléctrica",165,"",117,70,ingreso con menos de 100 casos,3679.0,2834.0,2638.0,0.931,0.7702,0.271,18357.0,18604.0,0.4025,0.293,0.1095,0.0121
+071700,"Ingeniería, manufactura y construcción",Ingeniería industrial,158,"",120,82,ingreso con menos de 100 casos,3603.0,2936.0,2772.0,0.9442,0.8149,0.1182,25683.0,26864.0,0.3155,0.198,0.1175,0.0126
+021500,Artes y humanidades,Diseño y comunicación gráfica y editorial,154,"",115,64,ingreso con menos de 100 casos,3515.0,2520.0,2422.0,0.9613,0.7168,0.1704,18010.0,18371.0,0.434,0.2842,0.1498,0.0271
+011100,Educación,Diseño curricular y pedagogía,139,"",90,53,ingreso con menos de 100 casos,3236.0,2214.0,2163.0,0.9769,0.6842,0.3406,13080.0,12625.0,0.273,0.1987,0.0743,0.0673
+042200,Administración y negocios,Administración turística y de restaurantes,128,"",98,78,ingreso con menos de 100 casos,2797.0,2244.0,2118.0,0.9437,0.8024,0.127,16306.0,16311.0,0.2071,0.1411,0.0661,
+062200,Tecnologías de la información y la comunicación,Informática,126,"",113,73,ingreso con menos de 100 casos,2737.0,2557.0,2513.0,0.9826,0.9345,0.1293,20799.0,21007.0,0.3376,0.2611,0.0765,0.0069
+032100,Ciencias sociales y derecho,Comunicación y periodismo,122,"",93,49,ingreso con menos de 100 casos,3037.0,2565.0,2449.0,0.9547,0.8446,0.151,19528.0,19867.0,0.5124,0.4035,0.1089,
+091100,Ciencias de la salud,Medicina general,110,"",71,31,ingreso con menos de 100 casos,3151.0,2062.0,1995.0,0.9674,0.6543,0.2677,16877.0,17182.0,0.5312,0.3931,0.1381,0.0296
+094100,Ciencias de la salud,Terapia y rehabilitación,108,"",67,32,ingreso con menos de 100 casos,2362.0,1522.0,1445.0,0.9493,0.6444,0.3366,11802.0,11848.0,0.3422,0.2077,0.1346,0.1236
+011500,Educación,Ciencias de la educación,104,"",71,37,ingreso con menos de 100 casos,2373.0,1692.0,1665.0,0.9841,0.7131,0.1122,20257.0,16613.0,0.4632,0.2489,0.2143,0.011
+012100,Educación,"Formación docente en educación básica, nivel preescolar",103,"",70,55,ingreso con menos de 100 casos,2318.0,1702.0,1648.0,0.968,0.7343,0.1648,12979.0,13197.0,0.1822,0.1396,0.0426,
+012200,Educación,"Formación docente en educación básica, nivel primaria",100,"",68,47,ingreso con menos de 100 casos,2256.0,1653.0,1631.0,0.9872,0.7327,0.0634,16896.0,16896.0,0.2751,0.1483,0.1267,
+061100,Tecnologías de la información y la comunicación,Ciencias computacionales,92,menos de 100 casos,73,41,ingreso con menos de 100 casos,2207.0,1658.0,1623.0,0.9791,0.7512,0.2247,21853.0,22769.0,0.4358,0.2716,0.1641,
+093100,Ciencias de la salud,Estomatología y odontología general,72,menos de 100 casos,48,31,ingreso con menos de 100 casos,1672.0,1150.0,1124.0,0.9771,0.6882,0.3589,19147.0,19113.0,0.3909,0.299,0.0919,
+022200,Artes y humanidades,Adquisición de idiomas extranjeros,69,menos de 100 casos,60,34,ingreso con menos de 100 casos,1451.0,1318.0,1259.0,0.955,0.9085,0.2124,13658.0,13871.0,0.3712,0.298,0.0732,0.013
+071100,"Ingeniería, manufactura y construcción",Mecánica y profesiones afines al trabajo metálico,63,menos de 100 casos,47,34,ingreso con menos de 100 casos,1257.0,926.0,926.0,1.0,0.7363,0.2207,17420.0,17764.0,0.2947,0.2214,0.0733,
+021600,Artes y humanidades,"Diseño industrial, de moda e interiores",60,menos de 100 casos,38,23,ingreso con menos de 100 casos,1452.0,993.0,944.0,0.951,0.6839,0.159,28611.0,29089.0,0.3836,0.2292,0.1544,
+031300,Ciencias sociales y derecho,Ciencias políticas,53,menos de 100 casos,38,23,ingreso con menos de 100 casos,1147.0,939.0,855.0,0.9108,0.8187,0.2325,14505.0,14505.0,0.3627,0.2838,0.0789,0.0327
+031500,Ciencias sociales y derecho,Trabajo y atención social,52,menos de 100 casos,28,16,ingreso con menos de 100 casos,954.0,556.0,496.0,0.8921,0.5828,0.1699,18656.0,18656.0,0.424,0.2798,0.1442,
+012300,Educación,"Formación docente en educación básica, nivel secundaria",45,menos de 100 casos,37,25,ingreso con menos de 100 casos,955.0,823.0,800.0,0.972,0.8614,0.0275,18252.0,18166.0,0.228,0.2201,0.008,
+041300,Administración y negocios,"Finanzas, banca y seguros",44,menos de 100 casos,38,23,ingreso con menos de 100 casos,1170.0,1071.0,1043.0,0.9745,0.9147,0.1271,18175.0,16869.0,0.342,0.2411,0.1009,0.0129
+033200,Ciencias sociales y derecho,Criminología y criminalística,44,menos de 100 casos,37,26,ingreso con menos de 100 casos,825.0,749.0,732.0,0.9775,0.9083,0.2766,11869.0,11866.0,0.2865,0.1888,0.0977,
+071600,"Ingeniería, manufactura y construcción",Tecnología para la protección del medio ambiente,41,menos de 100 casos,34,17,ingreso con menos de 100 casos,830.0,698.0,698.0,1.0,0.841,0.2556,8622.0,8458.0,0.5498,0.3894,0.1604,0.0199
+094200,Ciencias de la salud,Nutrición,40,menos de 100 casos,26,16,ingreso con menos de 100 casos,851.0,528.0,501.0,0.9498,0.6198,0.3782,11084.0,13114.0,0.3134,0.2567,0.0566,0.0833
+101100,Servicios,Deportes,35,menos de 100 casos,28,17,ingreso con menos de 100 casos,636.0,486.0,486.0,1.0,0.7642,0.2147,10875.0,10875.0,0.3532,0.2342,0.119,
+071500,"Ingeniería, manufactura y construcción","Vehículos, barcos y aeronaves motorizadas",35,menos de 100 casos,26,16,ingreso con menos de 100 casos,633.0,494.0,460.0,0.9317,0.7805,0.3564,17012.0,17012.0,0.4089,0.3586,0.0503,
+042400,Administración y negocios,Administración en el ámbito de la ingeniería y la construcción,34,menos de 100 casos,26,15,ingreso con menos de 100 casos,666.0,548.0,519.0,0.9471,0.8228,0.1207,14160.0,14476.0,0.4792,0.3997,0.0795,
+012601,Educación,Formación docente en cultura física,33,menos de 100 casos,26,12,ingreso con menos de 100 casos,676.0,577.0,530.0,0.9181,0.8544,0.3494,9552.0,10176.0,0.4732,0.3258,0.1474,
+062100,Tecnologías de la información y la comunicación,Telecomunicaciones,33,menos de 100 casos,23,19,ingreso con menos de 100 casos,1112.0,906.0,906.0,1.0,0.8147,0.0302,22907.0,19413.0,0.3585,0.3391,0.0195,
+071400,"Ingeniería, manufactura y construcción",Ingeniería de procesos químicos,33,menos de 100 casos,18,10,ingreso con menos de 100 casos,860.0,485.0,457.0,0.9418,0.5645,0.3835,11913.0,11913.0,0.395,0.291,0.1039,
+051100,"Ciencias naturales, matemáticas y estadística",Biología,31,menos de 100 casos,28,20,ingreso con menos de 100 casos,550.0,505.0,505.0,1.0,0.918,0.3592,12240.0,12240.0,0.2261,0.1749,0.0512,0.023
+031400,Ciencias sociales y derecho,Economía,30,menos de 100 casos,14,7,ingreso con menos de 100 casos,721.0,296.0,296.0,1.0,0.4107,0.7665,19746.0,19746.0,0.4713,0.163,0.3083,
+052200,"Ciencias naturales, matemáticas y estadística",Química,28,menos de 100 casos,16,10,ingreso con menos de 100 casos,667.0,375.0,375.0,1.0,0.5621,0.139,21698.0,21698.0,0.3416,0.3416,,0.0643
+082100,Agronomía y veterinaria,Veterinaria,27,menos de 100 casos,21,13,ingreso con menos de 100 casos,555.0,449.0,449.0,1.0,0.8082,0.0613,16499.0,16499.0,0.3748,0.1931,0.1817,
+051200,"Ciencias naturales, matemáticas y estadística",Bioquímica y biofísica,27,menos de 100 casos,22,15,ingreso con menos de 100 casos,430.0,387.0,344.0,0.8887,0.9001,0.6398,17798.0,18353.0,0.3315,0.1572,0.1743,
+031200,Ciencias sociales y derecho,Sociología y antropología,22,menos de 100 casos,19,13,ingreso con menos de 100 casos,479.0,403.0,403.0,1.0,0.8422,0.2981,20022.0,20022.0,0.3043,0.1492,0.1551,
+021300,Artes y humanidades,Música,21,menos de 100 casos,17,10,ingreso con menos de 100 casos,488.0,392.0,392.0,1.0,0.8046,0.4901,22049.0,22049.0,0.3496,0.3247,0.0249,
+072100,"Ingeniería, manufactura y construcción",Industria de la alimentación,19,menos de 100 casos,14,12,ingreso con menos de 100 casos,506.0,405.0,405.0,1.0,0.799,0.2345,15123.0,15503.0,0.1224,0.0612,0.0612,
+011300,Educación,Orientación e intervención educativa,18,menos de 100 casos,13,5,ingreso con menos de 100 casos,379.0,329.0,329.0,1.0,0.8696,0.2729,10520.0,10520.0,0.5928,0.5306,0.0622,
+021000,Artes y humanidades,Planes multidisciplinarios o generales del campo de artes,17,menos de 100 casos,9,5,ingreso con menos de 100 casos,571.0,284.0,218.0,0.7672,0.497,0.5485,10089.0,10089.0,0.3305,0.2823,0.0482,
+053100,"Ciencias naturales, matemáticas y estadística",Matemáticas,17,menos de 100 casos,12,7,ingreso con menos de 100 casos,397.0,306.0,284.0,0.9297,0.7701,0.073,14958.0,15774.0,0.4399,0.4399,,
+081100,Agronomía y veterinaria,Producción y explotación agrícola y ganadera,16,menos de 100 casos,10,8,ingreso con menos de 100 casos,270.0,156.0,156.0,1.0,0.5774,0.2538,21800.0,21800.0,0.2538,0.1193,0.1345,
+091340,Ciencias de la salud,Pediatría,14,menos de 100 casos,11,5,ingreso con menos de 100 casos,282.0,220.0,220.0,1.0,0.778,0.0666,21039.0,21039.0,0.6805,0.389,0.2916,
+071200,"Ingeniería, manufactura y construcción",Electricidad y generación de energía,14,menos de 100 casos,13,8,ingreso con menos de 100 casos,238.0,218.0,218.0,1.0,0.9164,0.424,15994.0,15994.0,0.2467,0.1446,0.1021,
+071000,"Ingeniería, manufactura y construcción","Planes multidisciplinarios o generales del campo de ingeniería mecánica, eléctrica, electrónica, química y profesiones afines",13,menos de 100 casos,12,7,ingreso con menos de 100 casos,279.0,263.0,263.0,1.0,0.943,0.1356,19029.0,19029.0,0.3597,0.1028,0.2569,
+021200,Artes y humanidades,Artes escénicas,12,menos de 100 casos,6,2,ingreso con menos de 100 casos,306.0,120.0,120.0,1.0,0.3913,0.3337,13352.0,13352.0,0.6966,0.6966,,
+021400,Artes y humanidades,Tecnologías audiovisuales para medios de comunicación,12,menos de 100 casos,9,8,ingreso con menos de 100 casos,270.0,223.0,210.0,0.9421,0.8248,0.4454,17824.0,19005.0,0.1634,0.1634,,
+999999,No especificado,Campo de formación académica no especificado,11,menos de 100 casos,5,2,ingreso con menos de 100 casos,152.0,68.0,68.0,1.0,0.4498,0.3364,31271.0,31271.0,0.6691,0.3364,0.3327,
+022500,Artes y humanidades,Historia y arqueología,11,menos de 100 casos,9,7,ingreso con menos de 100 casos,299.0,233.0,233.0,1.0,0.7794,,22653.0,22653.0,0.2084,0.1359,0.0725,
+061000,Tecnologías de la información y la comunicación,Planes multidisciplinarios o generales del campo de innovación en tecnologías de la información y la comunicación,10,menos de 100 casos,6,1,ingreso con menos de 100 casos,282.0,181.0,181.0,1.0,0.6429,0.0801,23650.0,23650.0,0.8716,0.6529,0.2188,
+031000,Ciencias sociales y derecho,Planes multidisciplinarios o generales del campo de ciencias sociales y estudios del comportamiento,10,menos de 100 casos,4,1,ingreso con menos de 100 casos,171.0,81.0,81.0,1.0,0.4748,0.7174,20000.0,20000.0,0.5453,0.5453,,0.172
+102100,Servicios,Servicios de transporte,9,menos de 100 casos,8,6,ingreso con menos de 100 casos,210.0,184.0,184.0,1.0,0.8733,,19020.0,23039.0,0.1172,0.077,0.0402,
+091327,Ciencias de la salud,Medicina interna,8,menos de 100 casos,8,6,ingreso con menos de 100 casos,324.0,324.0,324.0,1.0,1.0,,105204.0,105204.0,0.1854,0.1854,,
+051300,"Ciencias naturales, matemáticas y estadística",Ecología y ciencias ambientales,8,menos de 100 casos,6,3,ingreso con menos de 100 casos,326.0,272.0,272.0,1.0,0.8355,0.184,11577.0,11577.0,0.2019,0.1046,0.0973,0.0794
+032200,Ciencias sociales y derecho,Biblioteconomía y archivonomía,8,menos de 100 casos,0,0,ingreso con menos de 100 casos,184.0,,,,,,,,,,,
+012702,Educación,Formación docente en educación especial,7,menos de 100 casos,7,3,ingreso con menos de 100 casos,194.0,194.0,194.0,1.0,1.0,0.1677,14126.0,10532.0,0.5581,0.4077,0.1503,
+022600,Artes y humanidades,Filosofía y ética,7,menos de 100 casos,6,1,ingreso con menos de 100 casos,187.0,172.0,172.0,1.0,0.9159,0.2464,12000.0,12000.0,0.9329,0.7915,0.1414,
+095100,Ciencias de la salud,Atención prehospitalaria y emergencias médicas,7,menos de 100 casos,5,3,ingreso con menos de 100 casos,202.0,129.0,129.0,1.0,0.6354,0.4241,8022.0,8022.0,,,,0.4241
+091301,Ciencias de la salud,Anestesiología,6,menos de 100 casos,5,1,ingreso con menos de 100 casos,152.0,125.0,125.0,1.0,0.8195,0.1552,30000.0,,0.8448,0.6306,0.2142,
+012000,Educación,Planes multidisciplinarios o generales del campo de formación docente,6,menos de 100 casos,3,1,ingreso con menos de 100 casos,97.0,47.0,41.0,0.8674,0.4871,0.4373,1935.0,1935.0,0.8012,0.2385,0.5627,
+103100,Servicios,Seguridad para el trabajo,6,menos de 100 casos,3,2,ingreso con menos de 100 casos,280.0,172.0,122.0,0.709,0.6157,0.9028,3137.0,3137.0,0.0972,,0.0972,
+011400,Educación,Tecnología y comunicación educativa,5,menos de 100 casos,5,4,ingreso con menos de 100 casos,124.0,124.0,124.0,1.0,1.0,,15649.0,15649.0,0.1761,,0.1761,
+022100,Artes y humanidades,Teología,5,menos de 100 casos,2,2,ingreso con menos de 100 casos,146.0,60.0,60.0,1.0,0.4089,0.5105,8306.0,8306.0,,,,
+095400,Ciencias de la salud,Farmacia,5,menos de 100 casos,1,0,ingreso con menos de 100 casos,111.0,28.0,28.0,1.0,0.2514,,,,1.0,1.0,,
+012400,Educación,Formación docente en educación media superior,5,menos de 100 casos,4,0,ingreso con menos de 100 casos,87.0,73.0,73.0,1.0,0.8379,,,,1.0,0.8322,0.1678,
+072400,"Ingeniería, manufactura y construcción","Industria de la minería, extracción y metalurgia",5,menos de 100 casos,5,5,ingreso con menos de 100 casos,130.0,130.0,130.0,1.0,1.0,0.1956,11498.0,12407.0,,,,
+012602,Educación,Formación docente para las artes,5,menos de 100 casos,0,0,ingreso con menos de 100 casos,94.0,19.0,,,0.2024,,,,,,,
+012500,Educación,Formación docente en educación superior,4,menos de 100 casos,3,3,ingreso con menos de 100 casos,77.0,58.0,58.0,1.0,0.7528,1.0,2639.0,2639.0,,,,
+092202,Ciencias de la salud,Enfermería crítica y cuidados intensivos,4,menos de 100 casos,4,3,ingreso con menos de 100 casos,94.0,94.0,94.0,1.0,1.0,,12299.0,12299.0,0.2939,0.2939,,
+091316,Ciencias de la salud,Ginecología y obstetricia,4,menos de 100 casos,4,2,ingreso con menos de 100 casos,109.0,109.0,109.0,1.0,1.0,,25831.0,25831.0,0.5235,0.3157,0.2078,
+072200,"Ingeniería, manufactura y construcción","Industria textil, del calzado y piel",4,menos de 100 casos,4,4,ingreso con menos de 100 casos,53.0,53.0,53.0,1.0,1.0,,26575.0,26575.0,,,,
+052300,"Ciencias naturales, matemáticas y estadística",Ciencias de la tierra y de la atmósfera,4,menos de 100 casos,4,2,ingreso con menos de 100 casos,83.0,83.0,83.0,1.0,1.0,0.2784,10652.0,10652.0,0.5658,0.5658,,
+095300,Ciencias de la salud,Diagnóstico médico y tecnología del tratamiento,4,menos de 100 casos,4,3,ingreso con menos de 100 casos,52.0,52.0,52.0,1.0,1.0,0.4487,16994.0,16994.0,0.4487,,0.4487,
+022300,Artes y humanidades,Literatura,4,menos de 100 casos,2,2,ingreso con menos de 100 casos,49.0,23.0,23.0,1.0,0.4807,,12843.0,12843.0,,,,
+042500,Administración y negocios,"Administración en los campos de la educación, salud, deporte, agronomía y las artes y humanidades",4,menos de 100 casos,2,2,ingreso con menos de 100 casos,107.0,80.0,55.0,0.6838,0.7483,1.0,7248.0,7248.0,,,,
+042300,Administración y negocios,Administración pública,3,menos de 100 casos,2,1,ingreso con menos de 100 casos,99.0,75.0,75.0,1.0,0.7516,,36000.0,36000.0,0.4883,0.4883,,
+093201,Ciencias de la salud,Cirugía oral y maxilofacial,3,menos de 100 casos,3,2,ingreso con menos de 100 casos,82.0,82.0,82.0,1.0,1.0,0.4358,18239.0,18239.0,0.3272,0.3272,,
+095500,Ciencias de la salud,Audiometría y optometría,3,menos de 100 casos,0,0,ingreso con menos de 100 casos,81.0,,,,,,,,,,,
+091326,Ciencias de la salud,Medicina familiar,3,menos de 100 casos,3,2,ingreso con menos de 100 casos,92.0,92.0,92.0,1.0,1.0,0.1471,60000.0,60000.0,0.1471,,0.1471,
+104100,Servicios,Seguridad pública,3,menos de 100 casos,3,1,ingreso con menos de 100 casos,86.0,86.0,86.0,1.0,1.0,,20000.0,20000.0,0.6774,0.6774,,
+081200,Agronomía y veterinaria,Horticultura,3,menos de 100 casos,2,2,ingreso con menos de 100 casos,90.0,60.0,60.0,1.0,0.6681,,15000.0,15000.0,,,,
+081400,Agronomía y veterinaria,Pesca y acuacultura,3,menos de 100 casos,2,2,ingreso con menos de 100 casos,100.0,71.0,71.0,1.0,0.713,,10000.0,10000.0,,,,
+022000,Artes y humanidades,Planes multidisciplinarios o generales del campo de humanidades,3,menos de 100 casos,2,0,ingreso con menos de 100 casos,45.0,29.0,29.0,1.0,0.6508,0.5579,,,1.0,0.5579,0.4421,
+012701,Educación,Formación docente en educación inicial,2,menos de 100 casos,2,2,ingreso con menos de 100 casos,46.0,46.0,46.0,1.0,1.0,,12060.0,12060.0,,,,
+091337,Ciencias de la salud,Ortopedia y traumatología,2,menos de 100 casos,0,0,ingreso con menos de 100 casos,35.0,,,,,,,,,,,
+095600,Ciencias de la salud,Salud pública,2,menos de 100 casos,2,2,ingreso con menos de 100 casos,48.0,48.0,48.0,1.0,1.0,0.5354,15000.0,15000.0,,,,
+091335,Ciencias de la salud,Oftalmología,2,menos de 100 casos,0,0,ingreso con menos de 100 casos,53.0,,,,,,,,,,,
+092208,Ciencias de la salud,Otras especialidades de enfermería,2,menos de 100 casos,2,2,ingreso con menos de 100 casos,47.0,47.0,47.0,1.0,1.0,,20043.0,20043.0,,,,
+053200,"Ciencias naturales, matemáticas y estadística",Estadística y actuaría,1,menos de 100 casos,1,1,ingreso con menos de 100 casos,21.0,21.0,21.0,1.0,1.0,,12000.0,12000.0,,,,
+091305,Ciencias de la salud,Cirugía general,1,menos de 100 casos,1,1,ingreso con menos de 100 casos,10.0,10.0,10.0,1.0,1.0,,36000.0,36000.0,,,,
+093203,Ciencias de la salud,Odontopediatría,1,menos de 100 casos,1,1,ingreso con menos de 100 casos,28.0,28.0,28.0,1.0,1.0,,30000.0,30000.0,,,,

@@ -1,0 +1,10 @@
+nivel_exposicion_oit,ocupados_prom_8t,casos_equivalentes,casos_con_alguna_parte,pct_ocupados,pct_ocupados_con_nivel_asignado,niveles_altos
+Exposed: Gradient 4,17412.0,764.1,980.0,3.6,3.7,True
+Exposed: Gradient 3,39204.0,1718.6,2550.0,8.1,8.2,True
+Exposed: Gradient 2,36518.0,1700.0,3096.0,7.6,7.7,False
+Exposed: Gradient 1,57007.0,2688.6,3970.0,11.8,12.0,False
+Minimal Exposure,74983.0,3414.6,4290.0,15.5,15.7,False
+Not Exposed,251520.0,11910.5,12754.0,52.1,52.8,False
+Sin correspondencia CIUO / sin puntaje,6390.0,282.5,290.0,1.3,,False
+Ocupación no especificada,0.0,0.0,0.0,0.0,,False
+TOTAL ocupados,483035.0,22479.0,22479.0,100.0,,False

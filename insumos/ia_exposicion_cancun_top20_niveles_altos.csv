@@ -1,0 +1,21 @@
+rank,sinco2019,ocupacion_sinco2019,casos,ocupados_prom_8t,ocupados_niveles_altos,pct_en_niveles_altos,nivel_predominante,score_medio_oit_2025,ciuo08,niveles_oit,tipo_paso_2019_2011,bloque_ambiguo_tabla_2012,menos_de_100_casos,menos_de_30_casos
+1,3115,Trabajadores de apoyo en actividades administrativas diversas,376,8683.0,8683.0,100.0,Exposed: Gradient 4,0.6,4110,Exposed: Gradient 4,igual,False,False,False
+2,3211,Recepcionistas y trabajadores que brindan información (de forma personal),361,8514.0,8514.0,100.0,Exposed: Gradient 3,0.55,4224|4225|4226,Exposed: Gradient 3|Exposed: Gradient 3|Exposed: Gradient 3,igual,False,False,False
+3,3221,Trabajadores en agencias de viajes,252,6053.0,6053.0,100.0,Exposed: Gradient 3,0.56,4221,Exposed: Gradient 3,igual,False,False,False
+4,2121,Contadores y auditores,221,5066.0,5066.0,100.0,Exposed: Gradient 3,0.51,2411,Exposed: Gradient 3,igual,False,False,False
+5,2512,"Auxiliares en contabilidad, economía, finanzas y agentes de bolsa",270,5978.0,4782.0,80.0,Exposed: Gradient 4,0.596,3312|3313|4311|4312|4313,Exposed: Gradient 4|Exposed: Gradient 2|Exposed: Gradient 4|Exposed: Gradient 4|Exposed: Gradient 4,igual,False,False,False
+6,3121,"Cajeros, taquilleros y receptores de apuestas",566,12058.0,4019.0,33.3,Exposed: Gradient 3,0.473,4211|4212|5230,Exposed: Gradient 3|Exposed: Gradient 2|Exposed: Gradient 1,igual,False,False,False
+7,3111,Secretarias,167,3583.0,3583.0,100.0,Exposed: Gradient 3,0.55,3343|3344|4120,Exposed: Gradient 3|Exposed: Gradient 3|Exposed: Gradient 3,igual,False,False,False
+8,2511,"Auxiliares en administración, mercadotecnia, comercialización y comercio exterior",280,6466.0,3233.0,50.0,Exposed: Gradient 3,0.465,3323|3343,Minimal Exposure|Exposed: Gradient 3,igual,False,False,False
+9,2271,Desarrolladores y analistas de software y multimedia,133,2931.0,2345.0,80.0,Exposed: Gradient 3,0.548,2511|2512|2513|2514|2519,Exposed: Gradient 2|Exposed: Gradient 3|Exposed: Gradient 4|Exposed: Gradient 3|Exposed: Gradient 3,igual,False,False,False
+10,3141,Despachadores de transporte,74,1874.0,1874.0,100.0,Exposed: Gradient 3,0.5,4323,Exposed: Gradient 3,igual,False,True,False
+11,4221,Agentes y representantes de ventas y consignatarios,168,3547.0,1774.0,50.0,Exposed: Gradient 3,0.485,2433|2434|3322|3324,Exposed: Gradient 3|Exposed: Gradient 3|Exposed: Gradient 2|Exposed: Gradient 2,igual,False,False,False
+12,4222,Agentes de seguros y servicios financieros (ejecutivos de cuenta),67,1697.0,1697.0,100.0,Exposed: Gradient 4,0.6,3321|3311|4312,Exposed: Gradient 3|Exposed: Gradient 4|Exposed: Gradient 4,igual,False,True,False
+13,3113,Capturistas de datos,54,1245.0,1245.0,100.0,Exposed: Gradient 4,0.7,4132,Exposed: Gradient 4,igual,False,True,False
+14,3213,Telefonistas y telegrafistas,37,818.0,818.0,100.0,Exposed: Gradient 4,0.595,4223|4131,Exposed: Gradient 3|Exposed: Gradient 4,igual,True,True,False
+15,2651,"Técnicos en la instalación y reparación de redes, equipos y en sistemas computacionales",70,1550.0,388.0,25.0,Exposed: Gradient 2,0.465,3511|3512|3513|3514,Exposed: Gradient 2|Exposed: Gradient 2|Exposed: Gradient 2|Exposed: Gradient 3,igual,False,True,False
+16,2112,"Especialistas y consultores en mercadotecnia, publicidad, comunicación y comercio exterior",29,655.0,328.0,50.0,Exposed: Gradient 3,0.49,2431|2432,Exposed: Gradient 3|Exposed: Gradient 2,igual,False,True,True
+17,2152,Periodistas y redactores,13,287.0,287.0,100.0,Exposed: Gradient 3,0.54,2642,Exposed: Gradient 3,igual,False,True,True
+18,2532,Auxiliares en servicios jurídicos,24,549.0,274.0,50.0,Exposed: Gradient 3,0.47,3411|3342,Exposed: Gradient 1|Exposed: Gradient 3,igual,False,True,True
+19,3212,Trabajadores que brindan información por teléfono (centro de llamadas) y anunciadores,12,266.0,266.0,100.0,Exposed: Gradient 3,0.58,4222,Exposed: Gradient 3,igual,False,True,True
+20,4213,Vendedores por teléfono,14,252.0,252.0,100.0,Exposed: Gradient 4,0.61,5244,Exposed: Gradient 4,igual,False,True,True

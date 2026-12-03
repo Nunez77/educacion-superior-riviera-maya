@@ -1,0 +1,13 @@
+campo_cod,campo,casos_muestra,casos_ocupados,casos_con_ingreso,poblacion_prom_8t,ocupados_prom_8t,tasa_participacion_pct,tasa_ocupacion_pct,tasa_informalidad_pct,ingreso_mensual_promedio,ingreso_mensual_mediana,pct_ocupados_ingreso_no_especificado,pct_ocupados_ingreso_solo_rango,pct_ocupados_sin_monto_declarado,pct_ocupados_sin_pago,menos_de_100_casos,ingreso_menos_de_100_casos
+01,Educación,77033.0,52538.0,32259.0,2720192.0,1848083.0,69.6,97.6,22.4,13519.0,12200.0,17.5,22.7,40.2,1.8,False,False
+02,Artes y humanidades,24375.0,16271.0,8771.0,988168.0,645491.0,68.6,95.2,38.7,15575.0,12000.0,19.5,29.3,48.9,1.6,False,False
+03,Ciencias sociales y derecho,104589.0,72914.0,39440.0,3984957.0,2744193.0,71.7,96.0,32.5,15701.0,12040.0,20.9,29.1,49.9,2.0,False,False
+04,Administración y negocios,142105.0,101806.0,54519.0,5284519.0,3744927.0,73.4,96.5,25.7,16623.0,12900.0,21.0,28.5,49.5,1.7,False,False
+05,"Ciencias naturales, matemáticas y estadística",16528.0,10242.0,5716.0,609617.0,372475.0,64.2,95.2,27.4,18192.0,14000.0,19.2,27.0,46.2,1.8,False,False
+06,Tecnologías de la información y la comunicación,37588.0,28465.0,15702.0,1478866.0,1117495.0,78.9,95.8,22.9,17753.0,13600.0,20.4,28.9,49.3,1.5,False,False
+07,"Ingeniería, manufactura y construcción",104681.0,75136.0,40056.0,3731490.0,2638435.0,73.8,95.8,27.0,17348.0,14000.0,20.6,27.6,48.2,1.7,False,False
+08,Agronomía y veterinaria,14929.0,10126.0,5911.0,515854.0,354004.0,70.4,97.5,43.2,13445.0,10750.0,17.4,23.5,41.0,3.6,False,False
+09,Ciencias de la salud,68821.0,43659.0,24018.0,2374384.0,1521249.0,65.8,97.3,31.2,16136.0,13000.0,19.2,26.1,45.3,3.3,False,False
+10,Servicios,16501.0,11501.0,6663.0,630404.0,425528.0,70.2,96.2,37.3,14122.0,12000.0,17.7,27.8,45.5,2.1,False,False
+99,No especificado,3380.0,2241.0,827.0,163704.0,97668.0,62.8,95.0,28.1,17892.0,12900.0,31.6,31.1,62.7,0.6,False,False
+,TOTAL,610530.0,424899.0,233882.0,22482153.0,15509547.0,71.6,96.4,28.4,16048.0,12900.0,20.0,27.4,47.5,2.0,False,False

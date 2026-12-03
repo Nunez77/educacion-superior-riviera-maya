@@ -1,0 +1,13 @@
+campo_amplio,casos_muestra,aviso_muestra,casos_ocupados,casos_con_ingreso,aviso_ingreso,poblacion_promedio,pea_promedio,ocupados_promedio,tasa_ocupacion,tasa_participacion,tasa_informalidad,ingreso_mensual_promedio,ingreso_promedio_sin_estudiantes,pct_sin_ingreso_declarado,pct_solo_rango_salario_minimo,pct_ingreso_no_especificado,pct_no_recibe_ingresos
+Total licenciatura o más,7857,"",5720,3418,"",176438.0,133611.0,128937.0,0.965,0.7573,0.1937,17616.0,17861.0,0.3918,0.2879,0.1039,0.0132
+Administración y negocios,2530,"",1853,1098,"",57001.0,43058.0,41659.0,0.9675,0.7554,0.1642,17159.0,17531.0,0.4001,0.2974,0.1026,0.0106
+Ciencias sociales y derecho,1343,"",999,571,"",30344.0,23889.0,23039.0,0.9644,0.7873,0.228,17593.0,17697.0,0.4272,0.3175,0.1097,0.0076
+"Ingeniería, manufactura y construcción",910,"",662,404,"",20130.0,15345.0,14792.0,0.964,0.7623,0.224,19946.0,20575.0,0.3961,0.2838,0.1123,0.0172
+Servicios,701,"",514,324,"",14906.0,11426.0,10900.0,0.954,0.7665,0.1769,15526.0,15727.0,0.3479,0.2713,0.0766,0.012
+Ciencias de la salud,646,"",415,239,"",15087.0,9891.0,9639.0,0.9745,0.6556,0.2451,20420.0,21382.0,0.3814,0.2822,0.0992,0.0393
+Tecnologías de la información y la comunicación,600,"",474,292,"",13640.0,11334.0,10837.0,0.9562,0.8309,0.1455,18458.0,18395.0,0.4083,0.2935,0.1148,0.0016
+Educación,576,"",399,247,"",12911.0,9551.0,9302.0,0.9739,0.7398,0.1832,15049.0,14458.0,0.3198,0.2138,0.106,0.0176
+Artes y humanidades,375,"",275,158,"",8777.0,6365.0,6081.0,0.9553,0.7252,0.2243,18730.0,18921.0,0.4021,0.2911,0.111,0.0135
+"Ciencias naturales, matemáticas y estadística",116,"",89,58,ingreso con menos de 100 casos,2474.0,1949.0,1885.0,0.9668,0.7877,0.2907,15157.0,15265.0,0.3095,0.2499,0.0596,0.0304
+Agronomía y veterinaria,49,menos de 100 casos,35,25,ingreso con menos de 100 casos,1015.0,736.0,736.0,1.0,0.7249,0.0912,16622.0,16622.0,0.2823,0.143,0.1393,
+No especificado,11,menos de 100 casos,5,2,ingreso con menos de 100 casos,152.0,68.0,68.0,1.0,0.4498,0.3364,31271.0,31271.0,0.6691,0.3364,0.3327,

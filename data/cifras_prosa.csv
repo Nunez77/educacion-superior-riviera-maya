@@ -1,0 +1,122 @@
+clave,valor
+matricula_riviera_2020,"4,607"
+matricula_riviera_2025,"8,809"
+var_matricula_riviera,91%
+var_matricula_riviera_1d,91.2 %
+mat_Solidaridad_2020,"4,549"
+mat_Solidaridad_2025,"8,545"
+mat_Benito Juárez_2020,"29,383"
+mat_Benito Juárez_2025,"31,959"
+mat_Puerto Morelos_2020,58
+mat_Puerto Morelos_2025,67
+mat_Cozumel_2020,"1,513"
+mat_Cozumel_2025,"1,351"
+mat_Tulum_2020,0
+mat_Tulum_2025,197
+var_pdc,88%
+var_bj,8.8 %
+var_cozumel,-10.7 %
+niv_técnico superior universitario_2020,903
+niv_técnico superior universitario_2025,"1,462"
+niv_técnico superior universitario_var,61.9 %
+niv_licenciatura_2020,"3,548"
+niv_licenciatura_2025,"6,958"
+niv_licenciatura_var,96.1 %
+niv_especialidad_2020,5
+niv_especialidad_2025,0
+niv_especialidad_var,-100.0 %
+niv_maestría_2020,151
+niv_maestría_2025,366
+niv_maestría_var,142.4 %
+niv_doctorado_2020,0
+niv_doctorado_2025,23
+var_maestria_redondo,142%
+excluidos_sol_eq_lug,570
+riv_pct_sin_cubrir_6,20.1 %
+riv_pct_no_adm_6,24.6 %
+riv_no_adm_2020,68.5 %
+riv_no_adm_2025,5.8 %
+riv_sin_cubrir_2025,17.9 %
+riv_no_adm_abs_2020,"3,501"
+riv_una_inst_2020,"3,099"
+riv_an_sin_cubrir,"1,539"
+riv_an_pct_no_adm,30.9 %
+riv_an_pct_sin,24.4 %
+riv_an_no_adm,"2,305"
+riv_ah_pct_sin,51.0 %
+riv_ah_sin,364
+riv_ah_lug,714
+riv_cs_no_adm,993
+riv_cs_sin,627
+can_pct_no_adm_6,24.3 %
+can_pct_sin_6,28.4 %
+can_an_sin,"6,902"
+can_cs_sin,"3,781"
+can_cn_pct_sin,50.1 %
+enf_pub_pct,88%
+datos_sin,367
+datos_lug,888
+pub_2020,19%
+pub_2025,27%
+can_ocup,96.5%
+can_inf,19.4%
+nac_inf,28.4%
+med_can,"$15,000"
+med_nac,"$12,900"
+med30_can,"$15,000"
+med30_nac,"$14,000"
+med30_serv_can,"$15,000"
+med30_serv_nac,"$12,040"
+sin_monto,39%
+no_espec,10%
+solo_rango,29%
+enf_ocup,98.4%
+enf_inf,16.9%
+enf_inf_nac,29.6%
+enf_30h,89.5%
+enf_med,"$14,000"
+enf_casos_ing,101
+enf_gen,245
+enf_esp,6
+ia_g4,3.6%
+ia_g3,8.1%
+ia_alta,11.7%
+ia_personas,"56,600"
+ia_no_exp,52.1%
+den_Solidaridad_2022,"10,951"
+den_Solidaridad_2026,"10,942"
+den_Solidaridad_var,-0.1%
+den_Tulum_2022,"2,476"
+den_Tulum_2026,"3,621"
+den_Tulum_var,46.2%
+den_Puerto Morelos_2022,"1,219"
+den_Puerto Morelos_2026,"1,345"
+den_Puerto Morelos_var,10.3%
+den_bj_var,0.6%
+riv_51_2022,142
+riv_51_2024,127
+riv_51_2026,126
+riv_251_2022,109
+riv_251_2024,99
+riv_251_2026,88
+can_51_2022,357
+can_51_2024,365
+can_51_2026,342
+can_251_2022,152
+can_251_2024,137
+can_251_2026,120
+seis_251_2022,289
+seis_251_2026,236
+seis_51_2022,577
+seis_51_2026,523
+seis_11_30_var,8.9%
+hot251_2022,153
+hot251_2026,132
+apo51_2022,80
+apo51_2026,31
+apo251_2022,33
+apo251_2026,13
+edu51_2022,71
+edu51_2026,84
+bajaron,"3,634"
+subieron,"3,103"

@@ -1,0 +1,356 @@
+sinco2019,ocupacion_sinco2019,casos,ocupados_prom_8t,ocupados_niveles_altos,pct_en_niveles_altos,nivel_predominante,score_medio_oit_2025,ciuo08,niveles_oit,tipo_paso_2019_2011,bloque_ambiguo_tabla_2012,menos_de_100_casos,menos_de_30_casos
+4211,"Empleados de ventas, despachadores y dependientes en comercios",1180,24733.0,0.0,0.0,Exposed: Gradient 1,0.38,5223,Exposed: Gradient 1,igual,False,False,False
+5116,Meseros,1025,22282.0,0.0,0.0,Minimal Exposure,0.28,5131,Minimal Exposure,igual,False,False,False
+8342,"Conductores de autobuses, camiones, camionetas, taxis y automóviles de pasajeros",1002,21087.0,0.0,0.0,Exposed: Gradient 1,0.23,8331|8322,Not Exposed|Exposed: Gradient 1,igual,True,False,False
+5111,Cocineros,714,15848.0,0.0,0.0,Not Exposed,0.18,5120,Not Exposed,igual,False,False,False
+7121,"Albañiles, mamposteros y afines",718,14904.0,0.0,0.0,Not Exposed,0.11,7111|7112|7113|7114,Not Exposed|Not Exposed|Not Exposed|Not Exposed,igual,False,False,False
+9611,Trabajadores domésticos,706,13976.0,0.0,0.0,Not Exposed,0.14,9111,Not Exposed,igual,False,False,False
+3121,"Cajeros, taquilleros y receptores de apuestas",566,12058.0,4019.0,33.3,Exposed: Gradient 3,0.473,4211|4212|5230,Exposed: Gradient 3|Exposed: Gradient 2|Exposed: Gradient 1,igual,False,False,False
+5313,Vigilantes y guardias en establecimientos,510,10804.0,0.0,0.0,Not Exposed,0.17,5413|5414,Not Exposed|Not Exposed,igual,True,False,False
+9621,Barrenderos y trabajadores de limpieza (excepto en hoteles y restaurantes),506,10272.0,0.0,0.0,Not Exposed,0.098,9613|9123|7133|9129,Not Exposed|Not Exposed|Not Exposed|Not Exposed,igual,False,False,False
+7134,"Plomeros, fontaneros e instaladores de tubería",426,9449.0,0.0,0.0,Not Exposed,0.18,7126,Not Exposed,igual,False,False,False
+8341,"Conductores de camiones, camionetas y automóviles de carga",402,9218.0,0.0,0.0,Minimal Exposure,0.24,8332,Minimal Exposure,igual,False,False,False
+4111,Comerciantes en establecimientos,427,9008.0,0.0,0.0,Exposed: Gradient 2,0.39,5221|5211,Exposed: Gradient 2|Exposed: Gradient 1,igual,False,False,False
+3115,Trabajadores de apoyo en actividades administrativas diversas,376,8683.0,8683.0,100.0,Exposed: Gradient 4,0.6,4110,Exposed: Gradient 4,igual,False,False,False
+3211,Recepcionistas y trabajadores que brindan información (de forma personal),361,8514.0,8514.0,100.0,Exposed: Gradient 3,0.55,4224|4225|4226,Exposed: Gradient 3|Exposed: Gradient 3|Exposed: Gradient 3,igual,False,False,False
+9623,Mozos de hotel y restaurante,395,8253.0,0.0,0.0,Not Exposed,0.12,9112,Not Exposed,igual,False,False,False
+9622,Recamaristas y camaristas,390,8081.0,0.0,0.0,Not Exposed,0.12,9112,Not Exposed,igual,False,False,False
+5114,"Taqueros y preparadores de comida rápida, antojitos, pizzas, hot dogs, jugos, café, etcétera",405,8002.0,0.0,0.0,Not Exposed,0.21,5246|9411,Not Exposed|Not Exposed,igual,True,False,False
+9221,Trabajadores de apoyo en la construcción,325,6719.0,0.0,0.0,Not Exposed,0.09,9313,Not Exposed,igual,False,False,False
+2511,"Auxiliares en administración, mercadotecnia, comercialización y comercio exterior",280,6466.0,3233.0,50.0,Exposed: Gradient 3,0.465,3323|3343,Minimal Exposure|Exposed: Gradient 3,igual,False,False,False
+8344,Conductores de motocicleta,285,6074.0,0.0,0.0,Minimal Exposure,0.25,8321,Minimal Exposure,igual,False,False,False
+3221,Trabajadores en agencias de viajes,252,6053.0,6053.0,100.0,Exposed: Gradient 3,0.56,4221,Exposed: Gradient 3,igual,False,False,False
+2512,"Auxiliares en contabilidad, economía, finanzas y agentes de bolsa",270,5978.0,4782.0,80.0,Exposed: Gradient 4,0.596,3312|3313|4311|4312|4313,Exposed: Gradient 4|Exposed: Gradient 2|Exposed: Gradient 4|Exposed: Gradient 4|Exposed: Gradient 4,igual,False,False,False
+3132,Encargados y trabajadores en control de almacén y bodega,297,5948.0,0.0,0.0,Exposed: Gradient 2,0.405,4321|4322,Minimal Exposure|Exposed: Gradient 2,igual,True,False,False
+2632,Mecánicos en mantenimiento y reparación de vehículos de motor,299,5700.0,0.0,0.0,Not Exposed,0.19,7232,Not Exposed,igual,False,False,False
+2642,Electricistas y linieros,268,5469.0,0.0,0.0,Not Exposed,0.197,7411|7413|7421,Not Exposed|Not Exposed|Not Exposed,igual,False,False,False
+7513,"Trabajadores en la elaboración de pan, tortilla, repostería, y otros productos de cereales y harinas",233,5254.0,0.0,0.0,Not Exposed,0.17,7512,Not Exposed,igual,False,False,False
+2121,Contadores y auditores,221,5066.0,5066.0,100.0,Exposed: Gradient 3,0.51,2411,Exposed: Gradient 3,igual,False,False,False
+9512,Vendedores ambulantes de artículos diversos (excluyendo los de venta de alimentos),236,4638.0,0.0,0.0,Exposed: Gradient 2,0.33,5243|9520,Exposed: Gradient 2|Not Exposed,igual,True,False,False
+5115,Cantineros,208,4210.0,0.0,0.0,Not Exposed,0.26,5132,Not Exposed,igual,False,False,False
+9521,Preparadores y vendedores ambulantes de alimentos,203,4131.0,0.0,0.0,Not Exposed,0.22,5212,Not Exposed,igual,False,False,False
+9411,Ayudantes en la preparación de alimentos,192,3934.0,0.0,0.0,Not Exposed,0.13,9412,Not Exposed,igual,False,False,False
+2135,Abogados,163,3865.0,0.0,0.0,Minimal Exposure,0.365,2611|2619,Minimal Exposure|Minimal Exposure,igual,True,False,False
+3111,Secretarias,167,3583.0,3583.0,100.0,Exposed: Gradient 3,0.55,3343|3344|4120,Exposed: Gradient 3|Exposed: Gradient 3|Exposed: Gradient 3,igual,False,False,False
+4221,Agentes y representantes de ventas y consignatarios,168,3547.0,1774.0,50.0,Exposed: Gradient 3,0.485,2433|2434|3322|3324,Exposed: Gradient 3|Exposed: Gradient 3|Exposed: Gradient 2|Exposed: Gradient 2,igual,False,False,False
+1411,"Directores y gerentes de ventas, comercialización y alquiler",161,3533.0,0.0,0.0,Exposed: Gradient 2,0.44,1420,Exposed: Gradient 2,igual,False,False,False
+7221,"Herreros, balconeros, aluminadores y forjadores",169,3491.0,0.0,0.0,Not Exposed,0.17,7221,Not Exposed,igual,False,False,False
+5112,"Fonderos, vendedores y comerciantes de comida",158,3484.0,0.0,0.0,Not Exposed,0.18,5120,Not Exposed,igual,False,False,False
+5101,"Supervisores en la preparación y servicio de alimentos y bebidas, así como en servicios de esparcimiento y de hotelería",161,3476.0,0.0,0.0,Not Exposed,0.242,3434|5120|5131|5132|5246,Not Exposed|Not Exposed|Minimal Exposure|Not Exposed|Not Exposed,igual,False,False,False
+2637,"Técnicos en la instalación, reparación y mantenimiento de equipos de refrigeración, climas y aire acondicionado",160,3369.0,0.0,0.0,Not Exposed,0.21,7127,Not Exposed,igual,False,False,False
+9641,Lavanderos en establecimientos,150,3348.0,0.0,0.0,Not Exposed,0.16,8157,Not Exposed,igual,False,False,False
+5211,"Peluqueros, barberos, estilistas y peinadores",162,3183.0,0.0,0.0,Not Exposed,0.17,5141,Not Exposed,igual,False,False,False
+2332,Profesores de enseñanza primaria,132,3171.0,0.0,0.0,Not Exposed,0.26,2341,Not Exposed,igual,False,False,False
+2271,Desarrolladores y analistas de software y multimedia,133,2931.0,2345.0,80.0,Exposed: Gradient 3,0.548,2511|2512|2513|2514|2519,Exposed: Gradient 2|Exposed: Gradient 3|Exposed: Gradient 4|Exposed: Gradient 3|Exposed: Gradient 3,igual,False,False,False
+4224,Vendedores por catálogo,139,2926.0,0.0,0.0,Exposed: Gradient 2,0.49,3322,Exposed: Gradient 2,igual,False,False,False
+7311,"Carpinteros, ebanistas y cepilladores en la elaboración de productos de madera",136,2910.0,0.0,0.0,Not Exposed,0.185,7521|7317|7522|7523,Not Exposed|Not Exposed|Not Exposed|Not Exposed,igual,False,False,False
+4223,Agentes de bienes raíces,135,2868.0,0.0,0.0,Minimal Exposure,0.35,3334,Minimal Exposure,igual,False,False,False
+9601,"Supervisores en limpieza, amas de llaves, mayordomos y en estacionamientos",124,2789.0,0.0,0.0,Not Exposed,0.21,5151|5152,Not Exposed|Not Exposed,igual,False,False,False
+1412,Directores y gerentes de restaurantes y hoteles,120,2489.0,0.0,0.0,Exposed: Gradient 1,0.365,1411|1412,Exposed: Gradient 1|Minimal Exposure,igual,True,False,False
+7135,Pintores de brocha gorda,123,2453.0,0.0,0.0,Not Exposed,0.13,7131,Not Exposed,igual,False,False,False
+9231,"Trabajadores de apoyo en la elaboración, reparación y mantenimiento mecánico de equipos, maquinaria y productos de metal y de precisión",117,2436.0,0.0,0.0,Not Exposed,0.16,9321|9329,Not Exposed|Not Exposed,igual,False,False,False
+5213,Bañeros y masajistas,113,2411.0,0.0,0.0,Not Exposed,0.18,5142,Not Exposed,igual,False,False,False
+9711,"Trabajadores de paquetería, maleteros y botones de hotel",109,2396.0,0.0,0.0,Exposed: Gradient 1,0.37,9621,Exposed: Gradient 1,igual,False,False,False
+2436,Enfermeras y paramédicos profesionales,104,2351.0,0.0,0.0,Not Exposed,0.25,2221,Not Exposed,cambia,False,False,False
+5212,"Maquillistas, manicuristas, pedicuristas y tatuadores",104,2294.0,0.0,0.0,Not Exposed,0.18,5142,Not Exposed,igual,False,False,False
+5222,"Cuidadores de niños, personas con discapacidad y ancianos en casas particulares",101,2178.0,0.0,0.0,Not Exposed,0.205,5311|5162,Not Exposed|Not Exposed,igual,False,False,False
+4201,Encargados y supervisores de ventas de productos y de servicios financieros y de alquiler,108,2142.0,0.0,0.0,Minimal Exposure,0.36,5222,Minimal Exposure,igual,False,False,False
+5241,Jardineros en establecimientos,101,2039.0,0.0,0.0,Not Exposed,0.18,6113,Not Exposed,igual,False,False,False
+4232,Edecanes,80,2029.0,0.0,0.0,Exposed: Gradient 2,0.42,5242,Exposed: Gradient 2,igual,False,True,False
+2638,"Mecánicos en instalación, mantenimiento y reparación de equipos de refrigeración, climas y aire acondicionado.",90,1930.0,0.0,0.0,Not Exposed,0.21,7127,Not Exposed,igual,False,True,False
+3141,Despachadores de transporte,74,1874.0,1874.0,100.0,Exposed: Gradient 3,0.5,4323,Exposed: Gradient 3,igual,False,True,False
+7101,"Supervisores de trabajadores en la extracción, albañiles y en acabados de la construcción",79,1866.0,0.0,0.0,Not Exposed,0.285,3121|3123,Not Exposed|Not Exposed,igual,False,True,False
+2331,Profesores de enseñanza secundaria,79,1816.0,0.0,0.0,Not Exposed,0.3,2330,Not Exposed,igual,False,True,False
+2335,Profesores de enseñanza preescolar,70,1733.0,0.0,0.0,Not Exposed,0.21,2342,Not Exposed,igual,False,True,False
+7341,"Sastres y modistos, costureras y confecciona-",83,1731.0,0.0,0.0,Not Exposed,0.127,7531|7533|7535,Not Exposed|Not Exposed|Not Exposed,cambia,True,True,False
+7133,"Instaladores de material aislante, de impermeabilización, vidrio y otros materiales",77,1722.0,0.0,0.0,Not Exposed,0.135,7124|7125,Not Exposed|Not Exposed,igual,True,True,False
+9331,Cargadores,84,1701.0,0.0,0.0,Not Exposed,0.14,9333,Not Exposed,igual,False,True,False
+4222,Agentes de seguros y servicios financieros (ejecutivos de cuenta),67,1697.0,1697.0,100.0,Exposed: Gradient 4,0.6,3321|3311|4312,Exposed: Gradient 3|Exposed: Gradient 4|Exposed: Gradient 4,igual,False,True,False
+4212,"Anaqueleros, acomodadores y seleccionadores de mercancías y alimentadores de máquinas expendedoras",83,1689.0,0.0,0.0,Exposed: Gradient 1,0.323,5211|5245|5223,Exposed: Gradient 1|Minimal Exposure|Exposed: Gradient 1,igual,True,True,False
+4231,Demostradores y promotores,82,1662.0,0.0,0.0,Exposed: Gradient 2,0.42,5242,Exposed: Gradient 2,igual,False,True,False
+2643,"Técnicos en instalación y reparación de equipos electrónicos, telecomunicaciones y electrodoméstico (excepto equipos informáticos)",77,1660.0,0.0,0.0,Not Exposed,0.25,7421,Not Exposed,igual,False,True,False
+1511,"Coordinadores y jefes de área en administración, recursos humanos y mercadotecnia",69,1575.0,0.0,0.0,Minimal Exposure,0.36,1212|1213,Minimal Exposure|Not Exposed,igual,False,True,False
+2111,Administradores y especialistas en recursos humanos y sistemas de gestión,68,1558.0,0.0,0.0,Exposed: Gradient 2,0.435,2421|2422|2423|2424,Exposed: Gradient 2|Minimal Exposure|Exposed: Gradient 2|Exposed: Gradient 2,igual,False,True,False
+2651,"Técnicos en la instalación y reparación de redes, equipos y en sistemas computacionales",70,1550.0,388.0,25.0,Exposed: Gradient 2,0.465,3511|3512|3513|3514,Exposed: Gradient 2|Exposed: Gradient 2|Exposed: Gradient 2|Exposed: Gradient 3,igual,False,True,False
+5312,Policías y agentes de tránsito,62,1517.0,0.0,0.0,Not Exposed,0.14,5412,Not Exposed,igual,False,True,False
+7511,"Trabajadores en la elaboración de productos de carne, pescado y sus derivados",79,1514.0,0.0,0.0,Not Exposed,0.13,7511,Not Exposed,igual,False,True,False
+7213,"Hojalateros, chaperos, latoneros, cobreros y pintores de metales",72,1405.0,0.0,0.0,Not Exposed,0.165,7213|7132,Not Exposed|Not Exposed,igual,True,True,False
+2411,Médicos generales y familiares,49,1383.0,0.0,0.0,Not Exposed,0.29,2211,Not Exposed,igual,False,True,False
+1211,"Directores y gerentes en administración, recursos humanos y mercadotecnia",56,1339.0,0.0,0.0,Exposed: Gradient 2,0.388,1212|1213|1221|1219,Minimal Exposure|Not Exposed|Exposed: Gradient 2|Exposed: Gradient 2,igual,False,True,False
+2321,Profesores universitarios y de enseñanza superior,59,1307.0,0.0,0.0,Minimal Exposure,0.36,2310|2320,Minimal Exposure|Minimal Exposure,igual,False,True,False
+2263,"Arquitectos, planificadores urbanos y del transporte",58,1283.0,0.0,0.0,Minimal Exposure,0.383,2161|2162|2164,Minimal Exposure|Minimal Exposure|Minimal Exposure,igual,False,True,False
+3113,Capturistas de datos,54,1245.0,1245.0,100.0,Exposed: Gradient 4,0.7,4132,Exposed: Gradient 4,igual,False,True,False
+2552,Animadores y organizadores de eventos,54,1222.0,0.0,0.0,Exposed: Gradient 2,0.475,2656|3332,Exposed: Gradient 2|Exposed: Gradient 2,igual,True,True,False
+2142,Psicólogos,50,1216.0,0.0,0.0,Exposed: Gradient 1,0.39,2634,Exposed: Gradient 1,igual,False,True,False
+4214,Choferes vendedores,55,1174.0,0.0,0.0,Exposed: Gradient 1,0.38,5223,Exposed: Gradient 1,igual,False,True,False
+2162,"Dibujantes y diseñadores artísticos, ilustradores y grabadores",54,1162.0,0.0,0.0,Not Exposed,0.21,2651,Not Exposed,igual,False,True,False
+2322,Profesores de preparatoria y equivalentes,45,1095.0,0.0,0.0,Minimal Exposure,0.35,2320,Minimal Exposure,igual,False,True,False
+2654,"Auxiliares y técnicos de ingeniería de audio, sonido e iluminación",50,1077.0,0.0,0.0,Minimal Exposure,0.35,3521,Minimal Exposure,igual,False,True,False
+2644,"Trabajadores en instalación y reparación de equipos electrónicos, telecomunicaciones y electrodoméstico (excepto equipos informáticos)",48,1075.0,0.0,0.0,Not Exposed,0.25,7421,Not Exposed,igual,False,True,False
+2655,Fotógrafos,51,1070.0,0.0,0.0,Exposed: Gradient 1,0.39,3431,Exposed: Gradient 1,igual,False,True,False
+4312,"Trabajadores en el alquiler de bienes muebles (loza, películas, video juegos, etcétera)",49,1042.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,False
+5221,"Cuidadores de niños, personas con discapacidad y ancianos en establecimientos",49,1039.0,0.0,0.0,Not Exposed,0.19,5311|5321|5312,Not Exposed|Not Exposed|Not Exposed,igual,False,True,False
+3101,"Supervisores de secretarias, capturistas, cajeros y trabajadores de control de archivo y transporte",44,1020.0,0.0,0.0,Exposed: Gradient 2,0.43,3341,Exposed: Gradient 2,igual,False,True,False
+7515,"Trabajadores en la elaboración de productos a base de azúcar, chocolate, confitería y tabaco",50,1007.0,0.0,0.0,Not Exposed,0.155,7512|7516,Not Exposed|Not Exposed,igual,True,True,False
+9712,Empacadores de objetos y mercancías,49,978.0,0.0,0.0,Exposed: Gradient 1,0.37,9621,Exposed: Gradient 1,igual,False,True,False
+2261,Ingenieros civiles y de la construcción,37,970.0,0.0,0.0,Not Exposed,0.3,2142,Not Exposed,igual,False,True,False
+9236,"Trabajadores de apoyo en la industria de alimentos, bebidas y productos de tabaco",51,969.0,0.0,0.0,Not Exposed,0.16,9321|9329,Not Exposed|Not Exposed,igual,False,True,False
+9661,Recolectores de basura y material reciclable,42,923.0,0.0,0.0,Not Exposed,0.09,9611,Not Exposed,igual,False,True,False
+9631,Lavadores de vehículos en establecimientos,49,916.0,0.0,0.0,Not Exposed,0.09,9122,Not Exposed,igual,False,True,False
+8351,Conductores de maquinaria móvil para la construcción y minería,41,910.0,0.0,0.0,Not Exposed,0.13,8342,Not Exposed,igual,False,True,False
+2172,Músicos,38,881.0,0.0,0.0,Not Exposed,0.28,2652,Not Exposed,igual,False,True,False
+3213,Telefonistas y telegrafistas,37,818.0,818.0,100.0,Exposed: Gradient 4,0.595,4223|4131,Exposed: Gradient 3|Exposed: Gradient 4,igual,True,True,False
+8322,Oficiales y marineros de cubierta y prácticos,35,810.0,0.0,0.0,Not Exposed,0.215,3152|8350,Not Exposed|Not Exposed,igual,True,True,False
+3222,"Guías de turismo en museos, casinos, parques, cines y otros centros recreativos",40,807.0,0.0,0.0,Minimal Exposure,0.32,5113,Minimal Exposure,igual,False,True,False
+1315,"Directores y gerentes en construcción, reparación y mantenimiento",34,802.0,0.0,0.0,Minimal Exposure,0.34,1323,Minimal Exposure,igual,False,True,False
+7322,"Impresores, linotipistas, fotograbadores y encuadernadores",34,796.0,0.0,0.0,Not Exposed,0.283,7321|7322|7323,Exposed: Gradient 1|Not Exposed|Not Exposed,igual,True,True,False
+9232,"Trabajadores de apoyo en la industria eléctrica, electrónica y comunicaciones",41,792.0,0.0,0.0,Not Exposed,0.16,9321|9329,Not Exposed|Not Exposed,igual,False,True,False
+9722,Repartidores de mensajería (a pie y en bicicleta) y mandaderos,36,792.0,0.0,0.0,Exposed: Gradient 1,0.37,9621,Exposed: Gradient 1,igual,False,True,False
+2641,Técnicos eléctricos,35,780.0,0.0,0.0,Minimal Exposure,0.325,3113|3114,Not Exposed|Minimal Exposure,igual,True,True,False
+5413,Trabajadores de la fuerza armada terrestre,23,762.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,0310,s/p,igual,False,True,True
+2634,Mecánicos en mantenimiento y reparación de maquinaria e instrumentos industriales,36,761.0,0.0,0.0,Not Exposed,0.15,7233|7234,Not Exposed|Not Exposed,igual,True,True,False
+3131,Trabajadores en archivo y correspondencia,39,755.0,0.0,0.0,Exposed: Gradient 1,0.37,4415,Exposed: Gradient 1,igual,False,True,False
+8352,"Conductores de maquinaria móvil para el movimiento de mercancías en fábricas, puertos, comercios, etcétera",35,744.0,0.0,0.0,Not Exposed,0.19,8343|8344,Not Exposed|Not Exposed,igual,True,True,False
+2640,"Supervisores de técnicos eléctricos, en electrónica y de equipos en telecomunicaciones y electromecánicos",29,735.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+2716,Profesores en educación física y deporte,38,730.0,0.0,0.0,Not Exposed,0.25,3423,Not Exposed,igual,False,True,False
+2543,Diseñadores gráficos,34,676.0,0.0,0.0,Exposed: Gradient 2,0.49,2166,Exposed: Gradient 2,igual,False,True,False
+5242,Jardineros en casas particulares,29,676.0,0.0,0.0,Not Exposed,0.18,6113,Not Exposed,igual,False,True,True
+2821,Auxiliares en enfermería y paramédicos,34,671.0,192.0,28.6,Not Exposed,0.32,2240|3252|3253|3256|3344|5321|5322,Not Exposed|Exposed: Gradient 3|Not Exposed|Exposed: Gradient 1|Exposed: Gradient 3|Not Exposed|Minimal Exposure,igual,False,True,False
+3122,"Cobradores, pagadores y prestamistas",31,669.0,0.0,0.0,Exposed: Gradient 2,0.387,4214|5112|4213,Exposed: Gradient 2|Minimal Exposure|Exposed: Gradient 2,igual,False,True,False
+2412,Dentistas,26,666.0,0.0,0.0,Not Exposed,0.15,2261,Not Exposed,cambia,False,True,True
+7312,Pintores y barnizadores de madera,23,662.0,0.0,0.0,Not Exposed,0.14,7317,Not Exposed,igual,False,True,True
+2112,"Especialistas y consultores en mercadotecnia, publicidad, comunicación y comercio exterior",29,655.0,328.0,50.0,Exposed: Gradient 3,0.49,2431|2432,Exposed: Gradient 3|Exposed: Gradient 2,igual,False,True,True
+1323,Directores y gerentes en servicios de transporte,26,647.0,0.0,0.0,Minimal Exposure,0.38,1324,Minimal Exposure,igual,False,True,True
+1615,"Coordinadores y jefes de área en construcción, reparación y mantenimiento",31,645.0,0.0,0.0,Minimal Exposure,0.34,1323,Minimal Exposure,igual,False,True,False
+2633,Técnicos en mantenimiento y reparación de maquinaria e instrumentos industriales,27,634.0,0.0,0.0,Not Exposed,0.26,3115,Not Exposed,igual,False,True,True
+2711,Auxiliares y técnicos en pedagogía y en educación,26,632.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+2827,Fumigadores y controladores de plagas,31,632.0,0.0,0.0,Not Exposed,0.13,7544,Not Exposed,igual,False,True,False
+7212,Soldadores y oxicortadores,30,630.0,0.0,0.0,Not Exposed,0.13,7212,Not Exposed,igual,False,True,False
+9234,"Trabajadores de apoyo en la industria de la madera, papel y cartón",32,616.0,0.0,0.0,Not Exposed,0.16,9321|9329,Not Exposed|Not Exposed,igual,False,True,False
+3201,Supervisores de trabajadores que brindan y manejan información,24,582.0,0.0,0.0,Exposed: Gradient 2,0.43,3341,Exposed: Gradient 2,igual,False,True,True
+2174,Bailarines y coreógrafos,25,568.0,0.0,0.0,Not Exposed,0.19,2653,Not Exposed,igual,False,True,True
+1422,"Directores y gerentes de museos, cines y otros establecimientos deportivos y culturales",26,554.0,0.0,0.0,Minimal Exposure,0.31,1431|1341,Minimal Exposure|Minimal Exposure,igual,True,True,True
+2532,Auxiliares en servicios jurídicos,24,549.0,274.0,50.0,Exposed: Gradient 3,0.47,3411|3342,Exposed: Gradient 1|Exposed: Gradient 3,igual,False,True,True
+9222,Trabajadores de apoyo en plomería e instalación de tuberías,24,536.0,0.0,0.0,Not Exposed,0.09,9312|9313,Not Exposed|Not Exposed,igual,True,True,True
+8321,Capitanes y conductores de transporte marítimo,26,512.0,0.0,0.0,Not Exposed,0.29,3152,Not Exposed,igual,False,True,True
+5113,Cocineros domésticos,30,511.0,0.0,0.0,Not Exposed,0.18,5120,Not Exposed,igual,False,True,False
+2646,Trabajadores en reparación de equipos electromecánicos,22,506.0,0.0,0.0,Not Exposed,0.21,7412|7421,Not Exposed|Not Exposed,igual,False,True,True
+7123,Carpinteros de obra negra,24,496.0,0.0,0.0,Not Exposed,0.13,7115,Not Exposed,igual,False,True,True
+2622,"Auxiliares y técnicos topógrafos, en hidrología y geología",24,491.0,0.0,0.0,Not Exposed,0.26,3119,Not Exposed,igual,False,True,True
+9713,"Trabajadores de apoyo a la realización de espectáculos, deportes y en parques de diversiones",17,488.0,0.0,0.0,Exposed: Gradient 1,0.37,9621,Exposed: Gradient 1,igual,False,True,True
+1623,Coordinadores y jefes de área en servicios de transporte,22,468.0,0.0,0.0,Minimal Exposure,0.38,1324,Minimal Exposure,igual,False,True,True
+8301,Supervisores de conductores de transporte y de maquinaria móvil,24,459.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+1722,"Coordinadores y jefes de área en museos, cines, deportivos y servicios culturales",16,458.0,0.0,0.0,Minimal Exposure,0.32,1431,Minimal Exposure,igual,False,True,True
+2812,"Técnicos en aparatos de diagnóstico, tratamiento médico, podólogos y fisioterapeutas",18,445.0,0.0,0.0,Not Exposed,0.233,3211|3254|3255|3259,Not Exposed|Not Exposed|Not Exposed|Minimal Exposure,igual,False,True,True
+8163,Operadores de máquinas en la elaboración de bebidas alcohólicas y no alcohólicas,20,436.0,0.0,0.0,Not Exposed,0.185,8160|8183,Not Exposed|Not Exposed,igual,False,True,True
+7132,"Instaladores de pisos, azulejos, mosaicos y baldosas",19,434.0,0.0,0.0,Not Exposed,0.1,7122,Not Exposed,igual,False,True,True
+1212,"Directores y gerentes en servicios contables, financieros, banca y seguros",21,423.0,0.0,0.0,Exposed: Gradient 2,0.42,1211|1346|1219,Minimal Exposure|Exposed: Gradient 2|Exposed: Gradient 2,igual,True,True,True
+2531,Auxiliares en ciencias sociales y humanistas,18,420.0,210.0,50.0,Exposed: Gradient 4,0.518,3412|3433|4411|3312|3313|4311|4312|4313,Minimal Exposure|Exposed: Gradient 1|Exposed: Gradient 2|Exposed: Gradient 4|Exposed: Gradient 2|Exposed: Gradient 4|Exposed: Gradient 4|Exposed: Gradient 4,cambia,False,True,True
+9311,Ayudantes de conductores de transporte terrestre con motor,20,414.0,0.0,0.0,Exposed: Gradient 1,0.233,8332|8331|8322,Minimal Exposure|Not Exposed|Exposed: Gradient 1,igual,False,True,True
+2253,Ingenieros industriales,16,408.0,0.0,0.0,Minimal Exposure,0.37,2141,Minimal Exposure,igual,False,True,True
+5301,Supervisores en servicios de protección y vigilancia,18,396.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+2630,"Supervisores de mecánicos y técnicos en mantenimiento y reparación de equipos mecánicos, vehículos de motor, instrumentos industriales y equipo de refrigeración",17,393.0,0.0,0.0,Not Exposed,0.26,3115,Not Exposed,igual,False,True,True
+1314,Directores y gerentes en producción manufacturera,18,390.0,0.0,0.0,Minimal Exposure,0.38,1321,Minimal Exposure,igual,False,True,True
+8343,Choferes en casas particulares,15,388.0,0.0,0.0,Exposed: Gradient 1,0.28,8322,Exposed: Gradient 1,igual,False,True,True
+2429,Otros médicos especialistas,11,379.0,0.0,0.0,Not Exposed,0.263,2212|2264|2266,Not Exposed|Minimal Exposure|Not Exposed,manual,True,True,True
+7131,"Yeseros, escayolistas y otros recubridores de techos y paredes",22,377.0,0.0,0.0,Not Exposed,0.11,7123,Not Exposed,igual,False,True,True
+1523,Coordinadores y jefes de área en centros de enseñanza y capacitación,15,371.0,0.0,0.0,Minimal Exposure,0.36,1345,Minimal Exposure,igual,False,True,True
+1423,Directores y gerentes en servicios funerarios y otros servicios,15,364.0,0.0,0.0,Minimal Exposure,0.34,1343|1439,Minimal Exposure|s/p,igual,False,True,True
+2714,Instructores en idiomas extranjeros,14,363.0,0.0,0.0,Minimal Exposure,0.34,2353,Minimal Exposure,igual,False,True,True
+7411,"Trabajadores en la elaboración y reparación de productos de hule, caucho, plásticos y vulcanización de neumáticos",20,359.0,0.0,0.0,Not Exposed,0.175,8141|8142,Not Exposed|Not Exposed,igual,False,True,True
+1421,"Directores y productores artísticos de cine, teatro y afines",11,354.0,0.0,0.0,Minimal Exposure,0.37,2654,Minimal Exposure,igual,False,True,True
+2544,"Decoradores de interiores, jardines y diversos materiales (tazas, llaveros, etcétera)",18,348.0,0.0,0.0,Minimal Exposure,0.37,3432,Minimal Exposure,igual,False,True,True
+2715,Instructores y capacitadores en oficios y para el trabajo,18,347.0,0.0,0.0,Minimal Exposure,0.265,2359|5165,Minimal Exposure|Not Exposed,igual,True,True,True
+6211,Trabajadores en actividades pesqueras,17,344.0,0.0,0.0,Not Exposed,0.157,6222|6223|6340,Not Exposed|Not Exposed|Not Exposed,igual,False,True,True
+1223,Directores y gerentes en centros de enseñanza y capacitación,16,343.0,0.0,0.0,Minimal Exposure,0.36,1345,Minimal Exposure,igual,False,True,True
+1711,"Coordinadores y jefes de área de ventas, comercialización y alquiler",17,343.0,0.0,0.0,Exposed: Gradient 2,0.413,1221|1222|1420,Exposed: Gradient 2|Minimal Exposure|Exposed: Gradient 2,igual,False,True,True
+2811,Enfermeras (técnicas),21,339.0,0.0,0.0,Minimal Exposure,0.22,3221|3253,Minimal Exposure|Not Exposed,igual,False,True,True
+2437,Fisioterapeutas y logopedas,17,336.0,0.0,0.0,Minimal Exposure,0.26,2264|2266,Minimal Exposure|Not Exposed,cambia,True,True,True
+9662,Clasificadores de desechos,16,331.0,0.0,0.0,Not Exposed,0.18,9612,Not Exposed,igual,False,True,True
+5254,Entrenadores de animales y ocupaciones relacionadas con el cuidado de mascotas,13,321.0,0.0,0.0,Not Exposed,0.17,5164|6129,Not Exposed|Not Exposed,igual,True,True,True
+2145,"Sacerdotes, pastores y otros teólogos",14,311.0,0.0,0.0,Not Exposed,0.17,2636,Not Exposed,igual,False,True,True
+2624,Auxiliares y técnicos en construcción y arquitectura,9,304.0,0.0,0.0,Not Exposed,0.28,3112,Not Exposed,igual,False,True,True
+2173,Cantantes,15,304.0,0.0,0.0,Not Exposed,0.28,2652,Not Exposed,igual,False,True,True
+5412,Trabajadores de la fuerza armada marítima,17,299.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,0310,s/p,igual,False,True,True
+7351,Tapiceros,15,297.0,0.0,0.0,Not Exposed,0.18,7534,Not Exposed,igual,False,True,True
+2312,"Pedagogos, orientadores educativos y otros especialistas en ciencias educativas",10,297.0,0.0,0.0,Exposed: Gradient 1,0.39,2351,Exposed: Gradient 1,igual,False,True,True
+1221,"Directores y gerentes en servicios de salud, protección civil y medio ambiente",9,293.0,0.0,0.0,Minimal Exposure,0.37,1342|1349,Minimal Exposure|Minimal Exposure,igual,False,True,True
+1712,Coordinadores y jefes de área de restaurantes y hoteles,15,289.0,0.0,0.0,Exposed: Gradient 1,0.365,1411|1412,Exposed: Gradient 1|Minimal Exposure,igual,False,True,True
+2152,Periodistas y redactores,13,287.0,287.0,100.0,Exposed: Gradient 3,0.54,2642,Exposed: Gradient 3,igual,False,True,True
+7517,Trabajadores en la elaboración de bebidas alcohólicas y no alcohólicas,14,285.0,0.0,0.0,Not Exposed,0.15,7514,Not Exposed,igual,False,True,True
+8101,Supervisores de operadores de maquinaria industrial,13,283.0,0.0,0.0,Minimal Exposure,0.35,3122,Minimal Exposure,igual,False,True,True
+5314,Vigilantes y porteros en casas particulares,14,282.0,0.0,0.0,Not Exposed,0.2,5414,Not Exposed,igual,False,True,True
+2645,Técnicos en reparación de equipos electromecánicos,12,276.0,0.0,0.0,Not Exposed,0.21,7412|7421,Not Exposed|Not Exposed,igual,True,True,True
+7613,Trabajadores del vidrio y similares,10,273.0,0.0,0.0,Not Exposed,0.19,7315,Not Exposed,igual,False,True,True
+3142,Checadores y revisores de transporte,15,272.0,0.0,0.0,Minimal Exposure,0.25,5112,Minimal Exposure,igual,False,True,True
+1512,"Coordinadores y jefes de área en servicios contables, financieros, banca y seguros",13,269.0,0.0,0.0,Exposed: Gradient 2,0.42,1211|1346,Minimal Exposure|Exposed: Gradient 2,igual,False,True,True
+5319,Otros trabajadores en servicios de protección,13,267.0,0.0,0.0,Not Exposed,0.165,5411|5412|5413|5414,Not Exposed|Not Exposed|Not Exposed|Not Exposed,nueva_aprox_subgrupo,True,True,True
+2712,Instructores en estudios y capacitación artística,13,266.0,0.0,0.0,Minimal Exposure,0.35,2354|2355,Minimal Exposure|Minimal Exposure,igual,True,True,True
+3212,Trabajadores que brindan información por teléfono (centro de llamadas) y anunciadores,12,266.0,266.0,100.0,Exposed: Gradient 3,0.58,4222,Exposed: Gradient 3,igual,False,True,True
+1723,Coordinadores y jefes de área en servicios funerarios y otros servicios,12,260.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,1439,s/p,igual,False,True,True
+2823,Auxiliares hospitalarios y de medicina,12,254.0,0.0,0.0,Not Exposed,0.18,3258|5321,Not Exposed|Not Exposed,igual,True,True,True
+4213,Vendedores por teléfono,14,252.0,252.0,100.0,Exposed: Gradient 4,0.61,5244,Exposed: Gradient 4,igual,False,True,True
+1122,Presidentes y directores generales en instituciones y empresas privadas,11,249.0,0.0,0.0,Minimal Exposure,0.38,1120,Minimal Exposure,igual,False,True,True
+5299,Otros trabajadores en servicios personales no,11,247.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,nueva_aprox_subgrupo,False,True,True
+7412,Trabajadores en la elaboración de sustancias y compuestos químicos,7,246.0,0.0,0.0,Not Exposed,0.24,8131,Not Exposed,igual,False,True,True
+5311,Bomberos,10,245.0,0.0,0.0,Not Exposed,0.18,5411,Not Exposed,igual,False,True,True
+2561,Deportistas,10,242.0,0.0,0.0,Not Exposed,0.23,3421,Not Exposed,igual,False,True,True
+7321,Artesanos y trabajadores en la elaboración de productos de papel y cartón,13,239.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,7319,s/p,igual,False,True,True
+2222,Químicos,9,237.0,0.0,0.0,Minimal Exposure,0.39,2113,Minimal Exposure,igual,False,True,True
+2514,"Valuadores, subastadores y rematadores",9,236.0,0.0,0.0,Exposed: Gradient 2,0.45,3315,Exposed: Gradient 2,igual,False,True,True
+8153,"Operadores de máquinas de costura, bordado y de corte para la confección de productos textiles y prendas de vestir",11,234.0,0.0,0.0,Not Exposed,0.185,8153|8183,Not Exposed|Not Exposed,igual,False,True,True
+7342,Artesanos y confeccionadores de productos texti-,11,228.0,0.0,0.0,Not Exposed,0.13,7318|7531|7535,Not Exposed|Not Exposed|Not Exposed,cambia,True,True,True
+7332,Tejedores de fibras,12,217.0,0.0,0.0,Not Exposed,0.13,7318,Not Exposed,igual,False,True,True
+2122,Asesores y analistas en finanzas,10,216.0,216.0,100.0,Exposed: Gradient 4,0.595,2412|2413,Exposed: Gradient 3|Exposed: Gradient 4,igual,True,True,True
+2232,Veterinarios y zootecnistas,12,216.0,0.0,0.0,Not Exposed,0.14,2250,Not Exposed,igual,False,True,True
+2822,Auxiliares y asistentes dentales,9,215.0,0.0,0.0,Not Exposed,0.16,3251,Not Exposed,igual,False,True,True
+2813,Técnicos de laboratorios médicos,8,214.0,0.0,0.0,Minimal Exposure,0.31,3212,Minimal Exposure,igual,False,True,True
+9642,Planchadores y tintoreros en establecimientos,7,210.0,0.0,0.0,Not Exposed,0.14,9121,Not Exposed,igual,False,True,True
+2424,Médicos internos,5,203.0,0.0,0.0,Not Exposed,0.27,2212,Not Exposed,manual,False,True,True
+2433,Nutriólogos,10,199.0,0.0,0.0,Minimal Exposure,0.41,2265,Minimal Exposure,cambia,False,True,True
+1524,"Coordinadores y jefes de área en servicios legales, jueces calificadores y fiscales",10,194.0,0.0,0.0,Minimal Exposure,0.345,2612|1349,Not Exposed|Minimal Exposure,igual,True,True,True
+2562,Entrenadores deportivos y directores técnicos,11,191.0,0.0,0.0,Minimal Exposure,0.37,3422,Minimal Exposure,igual,False,True,True
+2311,Supervisores e inspectores educativos,7,179.0,0.0,0.0,Exposed: Gradient 1,0.39,2351,Exposed: Gradient 1,igual,False,True,True
+2143,Especialistas en trabajo social,10,178.0,0.0,0.0,Not Exposed,0.28,2635,Not Exposed,igual,False,True,True
+2523,Agentes de recaudación tributaria y de licencias,8,174.0,0.0,0.0,Exposed: Gradient 2,0.46,3352|3354,Exposed: Gradient 2|Exposed: Gradient 2,igual,True,True,True
+2242,Ingenieros electrónicos,10,174.0,0.0,0.0,Exposed: Gradient 2,0.42,2152,Exposed: Gradient 2,igual,False,True,True
+9633,Cuidadores y acomodadores de autos en estacionamientos,9,167.0,0.0,0.0,Not Exposed,0.205,5414|5169,Not Exposed|Not Exposed,igual,True,True,True
+5201,Supervisores y encargados de trabajadores en cuidados personales y del hogar,10,165.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+1526,Coordinadores y jefes de área en servicios de vigilancia y seguridad,6,164.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,1439,s/p,igual,False,True,True
+2631,Técnicos en mantenimiento y reparación de vehículos de motor,9,162.0,0.0,0.0,Not Exposed,0.18,7231,Not Exposed,igual,False,True,True
+2521,Oficiales del ministerio público y detectives,7,159.0,0.0,0.0,Not Exposed,0.23,3355,Not Exposed,igual,False,True,True
+2252,Ingenieros mecánicos,6,153.0,0.0,0.0,Not Exposed,0.32,2144,Not Exposed,igual,False,True,True
+1521,"Coordinadores y jefes de área en servicios de salud, protección civil y medio ambiente",7,152.0,0.0,0.0,Minimal Exposure,0.35,1342|1343,Minimal Exposure|Minimal Exposure,igual,False,True,True
+2223,Ecólogos y especialistas en ciencias atmosféricas,8,151.0,75.0,50.0,Exposed: Gradient 3,0.46,2112|2133,Exposed: Gradient 3|Minimal Exposure,igual,True,True,True
+2241,Ingenieros eléctricos,7,151.0,0.0,0.0,Not Exposed,0.31,2151,Not Exposed,igual,False,True,True
+2825,Técnicos en seguridad en el trabajo e higiene,7,148.0,0.0,0.0,Not Exposed,0.24,3257,Not Exposed,igual,False,True,True
+7611,Alfareros y trabajadores ceramistas,6,148.0,0.0,0.0,Not Exposed,0.18,7314,Not Exposed,igual,False,True,True
+9235,Trabajadores de apoyo en la industria textil y del zapato,6,143.0,0.0,0.0,Not Exposed,0.16,9321|9329,Not Exposed|Not Exposed,igual,False,True,True
+7222,"Cerrajeros, afiladores y pulidores de herramientas",7,142.0,0.0,0.0,Not Exposed,0.2,7222,Not Exposed,igual,False,True,True
+8181,Operadores de máquinas e instalaciones para la generación de energía,5,140.0,0.0,0.0,Not Exposed,0.24,3131|8182,Not Exposed|Not Exposed,igual,False,True,True
+3231,Encuestadores,8,138.0,138.0,100.0,Exposed: Gradient 3,0.55,4227,Exposed: Gradient 3,igual,False,True,True
+2513,Tramitadores aduanales,6,136.0,136.0,100.0,Exposed: Gradient 3,0.57,3331,Exposed: Gradient 3,igual,False,True,True
+9899,"Otros trabajadores en actividades elementales y de apoyo, no clasificados anteriormente",6,135.0,0.0,0.0,Minimal Exposure,0.29,9629,Minimal Exposure,igual,False,True,True
+1113,Presidentes y autoridades municipales,5,134.0,0.0,0.0,Not Exposed,0.23,1113,Not Exposed,igual,False,True,True
+9643,Lavanderos y planchadores domésticos,8,130.0,0.0,0.0,Not Exposed,0.14,9121,Not Exposed,igual,False,True,True
+5231,Azafatas y sobrecargos,7,124.0,0.0,0.0,Not Exposed,0.22,5111,Not Exposed,igual,False,True,True
+7122,"Techadores (colocadores de palapas, etcétera)",7,122.0,0.0,0.0,Not Exposed,0.13,7121,Not Exposed,igual,False,True,True
+7211,"Moldeadores, torneros y troqueladores",5,120.0,0.0,0.0,Not Exposed,0.13,7211,Not Exposed,igual,False,True,True
+2653,Auxiliares y técnicos de equipos de grabación y reproducción de video,6,119.0,0.0,0.0,Minimal Exposure,0.35,3521,Minimal Exposure,igual,False,True,True
+2175,Actores,4,119.0,0.0,0.0,Minimal Exposure,0.31,2655,Minimal Exposure,igual,False,True,True
+7612,"Trabajadores en la elaboración de productos de cemento, cal, yeso, azulejo, piedra y ladrilleros",8,119.0,0.0,0.0,Not Exposed,0.18,7314,Not Exposed,igual,False,True,True
+1614,Coordinadores y jefes de área en producción manufacturera,5,118.0,0.0,0.0,Minimal Exposure,0.38,1321,Minimal Exposure,igual,False,True,True
+2428,Radiólogos,7,118.0,0.0,0.0,Not Exposed,0.27,2212,Not Exposed,manual,False,True,True
+2991,Otros especialistas no clasificados anteriormente,5,116.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+8123,"Operadores de máquinas que cortan, perforan, doblan, troquelan, sueldan, etc., piezas y productos metálicos",6,114.0,0.0,0.0,Not Exposed,0.26,8121,Not Exposed,igual,False,True,True
+9237,"Trabajadores de apoyo en la industria de la cerámica, vidrio y similares",6,113.0,0.0,0.0,Not Exposed,0.2,9321,Not Exposed,igual,False,True,True
+7353,Zapateros artesanales,5,113.0,0.0,0.0,Not Exposed,0.17,7536,Not Exposed,igual,False,True,True
+2625,Dibujantes técnicos,6,112.0,0.0,0.0,Minimal Exposure,0.265,3118|7316,Minimal Exposure|Not Exposed,igual,True,True,True
+6111,Trabajadores en el cultivo de maíz y/o frijol,5,109.0,0.0,0.0,Not Exposed,0.16,6111|6114|6310,Not Exposed|Not Exposed|Not Exposed,igual,False,True,True
+2426,Pediatras,3,109.0,0.0,0.0,Not Exposed,0.27,2212,Not Exposed,manual,False,True,True
+2553,"Payasos, mimos y cirqueros",5,108.0,0.0,0.0,Not Exposed,0.13,2659,Not Exposed,igual,False,True,True
+2262,"Ingenieros en topografía, hidrología, geología y geodesia",8,108.0,0.0,0.0,Exposed: Gradient 2,0.367,2114|2149|2165,Minimal Exposure|Not Exposed|Exposed: Gradient 2,igual,True,True,True
+7313,"Artesanos de productos de bejuco, vara, palma, carrizo y mimbre, excepto madera",3,107.0,0.0,0.0,Not Exposed,0.14,7317,Not Exposed,igual,False,True,True
+1132,Directores de organizaciones sindicales,4,107.0,0.0,0.0,Minimal Exposure,0.37,1114,Minimal Exposure,igual,False,True,True
+2153,Traductores e intérpretes,5,106.0,106.0,100.0,Exposed: Gradient 3,0.59,2643,Exposed: Gradient 3,igual,False,True,True
+8171,"Operadores de máquinas en la elaboración de cemento, cal, yeso y productos de cemento",7,105.0,0.0,0.0,Not Exposed,0.225,8114|8183,Not Exposed|Not Exposed,igual,False,True,True
+2826,"Curanderos, hierberos y hueseros",6,100.0,0.0,0.0,Not Exposed,0.19,3230,Not Exposed,igual,False,True,True
+2661,Controladores de tráfico aéreo,4,100.0,0.0,0.0,Minimal Exposure,0.31,3154,Minimal Exposure,igual,False,True,True
+2815,Técnicos de prótesis médicas y dentales,4,100.0,0.0,0.0,Not Exposed,0.18,3214,Not Exposed,igual,False,True,True
+7301,"Supervisores de artesanos y trabajadores en la elaboración de productos de madera, papel, textiles y de cuero y piel",4,97.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+1222,Directores y gerentes en desarrollo social y económico,5,96.0,0.0,0.0,Minimal Exposure,0.37,1344,Minimal Exposure,igual,False,True,True
+2992,Otros técnicos no clasificados anteriormente,4,94.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+1522,Coordinadores y jefes de área en desarrollo social y económico,4,93.0,0.0,0.0,Minimal Exposure,0.37,1344,Minimal Exposure,igual,False,True,True
+7343,Bordadores y deshiladores,4,84.0,0.0,0.0,Not Exposed,0.12,7533,Not Exposed,igual,False,True,True
+1226,Directores en servicios de vigilancia y seguridad,4,83.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,1439,s/p,igual,False,True,True
+1121,Presidentes y directores generales en instituciones públicas,3,81.0,0.0,0.0,Minimal Exposure,0.38,1112,Minimal Exposure,igual,False,True,True
+2434,Profesionistas en seguridad e higiene y salud pú-,2,81.0,0.0,0.0,Not Exposed,0.28,2263,Not Exposed,cambia,False,True,True
+6114,Trabajadores en el cultivo de frutales,3,80.0,0.0,0.0,Not Exposed,0.17,6114,Not Exposed,igual,False,True,True
+9233,"Trabajadores de apoyo en la industria química, petroquímica y plásticos",3,79.0,0.0,0.0,Not Exposed,0.16,9321|9329,Not Exposed|Not Exposed,igual,False,True,True
+9731,Lecturistas de medidores,5,78.0,0.0,0.0,Exposed: Gradient 1,0.38,9623,Exposed: Gradient 1,igual,False,True,True
+8349,"Otros conductores de transporte terrestre con motor, no clasificados anteriormente",3,72.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+2161,Pintores,3,70.0,0.0,0.0,Not Exposed,0.21,2651,Not Exposed,igual,False,True,True
+9721,Carteros (a pie y en bicicleta),3,70.0,0.0,0.0,Exposed: Gradient 2,0.41,4412,Exposed: Gradient 2,igual,False,True,True
+7501,"Supervisores de trabajadores en la elaboración y procesamiento de alimentos, bebidas y productos de tabaco",3,66.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+2164,Escenógrafos,4,65.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+7514,Trabajadores en la elaboración de productos a base de frutas y verduras,3,64.0,0.0,0.0,Not Exposed,0.15,7514,Not Exposed,igual,False,True,True
+2652,Técnicos en operaciones de equipos de radio,3,64.0,0.0,0.0,Minimal Exposure,0.4,3521|3522,Minimal Exposure|Minimal Exposure,igual,False,True,True
+2612,"Auxiliares y técnicos en ciencias biológicas, químicas y del medio ambiente",3,63.0,0.0,0.0,Exposed: Gradient 1,0.32,3111|3141,Not Exposed|Exposed: Gradient 1,igual,False,True,True
+6223,Trabajadores en viveros e invernaderos,2,63.0,0.0,0.0,Not Exposed,0.18,6113,Not Exposed,igual,False,True,True
+1224,"Jueces de juzgado, directores y gerentes en servicios legales y procuración de justicia",3,62.0,0.0,0.0,Minimal Exposure,0.345,2612|1349,Not Exposed|Minimal Exposure,igual,True,True,True
+9651,Ayudantes de jardineros,3,60.0,0.0,0.0,Not Exposed,0.12,9214,Not Exposed,igual,False,True,True
+1329,"Otros directores y gerentes en informática, teleco-",4,58.0,0.0,0.0,Minimal Exposure,0.407,1330|1324|1223,Exposed: Gradient 2|Minimal Exposure|Minimal Exposure,nueva_aprox_subgrupo,False,True,True
+2281,Ingenieros en comunicaciones y telecomunicaciones,3,52.0,0.0,0.0,Exposed: Gradient 2,0.48,2153,Exposed: Gradient 2,igual,False,True,True
+1611,"Coordinadores y jefes de área en producción agropecuaria, silvícola y pesquera",2,52.0,0.0,0.0,Minimal Exposure,0.245,1311|1312,Minimal Exposure|Not Exposed,igual,False,True,True
+9321,Conductores de vehículos de transporte en bicicleta,2,52.0,0.0,0.0,Not Exposed,0.21,9331,Not Exposed,igual,False,True,True
+2522,Agentes aduanales y fronterizos,2,51.0,0.0,0.0,Minimal Exposure,0.32,3351,Minimal Exposure,igual,False,True,True
+8324,"Conductores de pequeñas embarcaciones (lanchas, botes, trajineras, etcétera)",2,50.0,0.0,0.0,Not Exposed,0.14,8350,Not Exposed,igual,False,True,True
+1321,Directores y gerentes en informática,2,50.0,0.0,0.0,Exposed: Gradient 2,0.44,1330,Exposed: Gradient 2,igual,False,True,True
+2272,Administradores de bases de datos y redes de computadora,3,46.0,34.0,75.0,Exposed: Gradient 3,0.538,2521|2522|2523|2529,Exposed: Gradient 3|Exposed: Gradient 3|Exposed: Gradient 3|Exposed: Gradient 2,igual,False,True,True
+7201,Supervisores de artesanos y trabajadores en el tratamiento y elaboración de productos de metal,2,46.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+2113,Especialistas en hotelería y turismo,2,43.0,0.0,0.0,Minimal Exposure,0.42,2422,Minimal Exposure,igual,False,True,True
+5253,Trabajadores en servicios funerarios,4,43.0,0.0,0.0,Not Exposed,0.17,5163,Not Exposed,igual,False,True,True
+8114,Operadores de equipos portátiles especializados para la construcción,2,43.0,0.0,0.0,Not Exposed,0.13,8342,Not Exposed,igual,False,True,True
+2524,"Inspectores en seguridad social, de precios y otros inspectores públicos",2,42.0,0.0,0.0,Exposed: Gradient 2,0.405,3353|3359,Exposed: Gradient 2|Minimal Exposure,igual,False,True,True
+1322,Directores y gerentes en comunicación y telecomunicaciones,2,42.0,0.0,0.0,Exposed: Gradient 2,0.44,1330,Exposed: Gradient 2,igual,False,True,True
+5251,"Astrólogos, adivinadores y afines",2,39.0,0.0,0.0,Minimal Exposure,0.3,5161,Minimal Exposure,igual,False,True,True
+4311,"Trabajadores en el alquiler inmobiliario (casas, terrenos, etcétera)",3,37.0,0.0,0.0,Minimal Exposure,0.35,3334,Minimal Exposure,igual,False,True,True
+9111,Trabajadores de apoyo en actividades agrícolas,1,37.0,0.0,0.0,Not Exposed,0.09,9211,Not Exposed,igual,False,True,True
+1112,Legisladores,2,36.0,0.0,0.0,Not Exposed,0.31,1111,Not Exposed,igual,False,True,True
+1313,Directores y gerentes en generación y provisión de energía eléctrica y agua,1,36.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+6311,Operadores de maquinaria agropecuaria y forestal,2,36.0,0.0,0.0,Not Exposed,0.12,8341,Not Exposed,igual,False,True,True
+2614,"Auxiliares y técnicos en veterinaria, pesca y forestación",2,36.0,0.0,0.0,Not Exposed,0.14,3240,Not Exposed,igual,False,True,True
+8212,Ensambladores y montadores de partes eléctricas y electrónicas,2,36.0,0.0,0.0,Minimal Exposure,0.28,8212,Minimal Exposure,igual,False,True,True
+2421,Anestesiólogos,1,36.0,0.0,0.0,Not Exposed,0.27,2212,Not Exposed,cambia,False,True,True
+8113,"Operadores de máquinas y equipos para la captación, bombeo y distribución de agua",2,34.0,0.0,0.0,Not Exposed,0.19,8113,Not Exposed,igual,False,True,True
+4301,Supervisores en servicios de alquiler,2,33.0,0.0,0.0,Minimal Exposure,0.36,5222,Minimal Exposure,cambia,False,True,True
+1621,Coordinadores y jefes de área en informática,1,33.0,0.0,0.0,Exposed: Gradient 2,0.44,1330,Exposed: Gradient 2,igual,False,True,True
+1622,Coordinadores y jefes de área en comunicación y telecomunicaciones,1,33.0,0.0,0.0,Exposed: Gradient 2,0.44,1330,Exposed: Gradient 2,igual,False,True,True
+2341,Profesores de personas con problemas de audición y lenguaje,1,32.0,0.0,0.0,Not Exposed,0.28,2352,Not Exposed,igual,False,True,True
+2423,Ginecólogos y obstetras,1,32.0,0.0,0.0,Not Exposed,0.27,2212,Not Exposed,manual,False,True,True
+2422,Cirujanos,1,30.0,0.0,0.0,Not Exposed,0.27,2212,Not Exposed,manual,False,True,True
+2639,"Otras ocupaciones de mecánicos y técnicos en el mantenimiento y reparación de equipos mecánicos, vehículos de motor e instrumentos industriales, no clasificados anteriormente",1,30.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+2342,Profesores de personas con problemas de aprendizaje,1,29.0,0.0,0.0,Not Exposed,0.28,2352,Not Exposed,igual,False,True,True
+8161,"Operadores de máquinas en la elaboración de alimentos, aceites, grasas, sal y especias",2,28.0,0.0,0.0,Not Exposed,0.185,8160|8183,Not Exposed|Not Exposed,igual,False,True,True
+9632,Lavadores de vehículos en vía pública,2,28.0,0.0,0.0,Not Exposed,0.18,9510,Not Exposed,igual,False,True,True
+2817,Técnicos en medicina alternativa,3,28.0,0.0,0.0,Minimal Exposure,0.32,2230,Minimal Exposure,igual,False,True,True
+2635,Técnicos en mantenimiento y reparación de instrumentos de precisión y musicales,1,27.0,0.0,0.0,Not Exposed,0.21,7311,Not Exposed,igual,False,True,True
+8201,"Supervisores en procesos de ensamblado y montaje de maquinaria, herramientas y productos metálicos y electrónicos",1,27.0,0.0,0.0,Minimal Exposure,0.33,3122|7543,Minimal Exposure|Minimal Exposure,igual,False,True,True
+2636,Mecánicos en mantenimiento y reparación de instrumentos de precisión y musicales,1,27.0,0.0,0.0,Not Exposed,0.17,7312|7222,Not Exposed|Not Exposed,igual,True,True,True
+2542,Diseñadores industriales,1,27.0,0.0,0.0,Minimal Exposure,0.35,2163,Minimal Exposure,igual,False,True,True
+9239,"Trabajadores de apoyo en la industria, no clasificados anteriormente",1,26.0,0.0,0.0,Not Exposed,0.12,9329,Not Exposed,igual,False,True,True
+1135,Directores de organizaciones civiles y religiosas,1,26.0,0.0,0.0,Minimal Exposure,0.37,1114,Minimal Exposure,igual,False,True,True
+1612,"Coordinadores y jefes de área en producción minera, petrolera y gas",1,26.0,0.0,0.0,Minimal Exposure,0.35,1322,Minimal Exposure,igual,False,True,True
+2621,Auxiliares y técnicos industriales y químicos,2,26.0,0.0,0.0,Not Exposed,0.32,3116,Not Exposed,igual,False,True,True
+2343,Otros profesores de enseñanza especial,1,26.0,0.0,0.0,Minimal Exposure,0.33,2359,Minimal Exposure,igual,False,True,True
+9212,Trabajadores de apoyo en la extracción,1,24.0,0.0,0.0,Not Exposed,0.11,9311,Not Exposed,igual,False,True,True
+9723,Repartidores de mercancías (a pie y en bicicleta),1,24.0,0.0,0.0,Exposed: Gradient 1,0.37,9621,Exposed: Gradient 1,igual,False,True,True
+7512,Trabajadores en la elaboración de productos lácteos,1,24.0,0.0,0.0,Not Exposed,0.22,7513,Not Exposed,igual,False,True,True
+2132,Investigadores y especialistas en sociología y desarrollo social,1,23.0,0.0,0.0,Exposed: Gradient 2,0.445,2632|2164,Exposed: Gradient 2|Minimal Exposure,igual,False,True,True
+8162,Operadores de máquinas en la elaboración de tabaco,2,23.0,0.0,0.0,Not Exposed,0.185,8160|8183,Not Exposed|Not Exposed,igual,False,True,True
+2399,"Otros profesores y especialistas en docencia, no",1,22.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,cambia,False,True,True
+2662,"Controladores de tráfico de otros transportes (terrestre, ferroviario y marítimo)",1,22.0,0.0,0.0,Not Exposed,0.17,8312,Not Exposed,igual,False,True,True
+7223,"Joyeros, orfebres, plateros y pulidores de metal",2,22.0,0.0,0.0,Not Exposed,0.175,7313|7224,Not Exposed|Not Exposed,igual,True,True,True
+6116,Trabajadores en otros cultivos agrícolas,1,22.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+2713,Instructores en estudios y capacitación comercial y administrativa,1,21.0,0.0,0.0,Exposed: Gradient 2,0.4,2359|2356,Minimal Exposure|Exposed: Gradient 2,igual,False,True,True
+9122,Trabajadores de apoyo en actividades de acuicultura y pesca,1,21.0,0.0,0.0,Not Exposed,0.11,9216,Not Exposed,igual,False,True,True
+1111,Altas autoridades gubernamentales y jurisdiccionales,1,20.0,0.0,0.0,Minimal Exposure,0.38,1112,Minimal Exposure,igual,False,True,True
+1613,Coordinadores y jefes de área en generación y provisión de energía eléctrica y agua,1,19.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+2611,"Auxiliares y técnicos en física, matemáticas, estadística y actuaría",1,19.0,12.0,66.7,Exposed: Gradient 4,0.49,3111|3314|4312,Not Exposed|Exposed: Gradient 3|Exposed: Gradient 4,igual,False,True,True
+7344,Patronistas de productos textiles,1,19.0,0.0,0.0,Not Exposed,0.17,7532,Not Exposed,igual,False,True,True
+2251,Ingenieros químicos,2,18.0,0.0,0.0,Minimal Exposure,0.35,2145,Minimal Exposure,igual,False,True,True
+3232,Codificadores de información,1,18.0,18.0,100.0,Exposed: Gradient 3,0.51,4413,Exposed: Gradient 3,igual,False,True,True
+8144,Operadores de máquinas para la impresión y encuadernación,1,18.0,0.0,0.0,Not Exposed,0.18,8143,Not Exposed,igual,False,True,True
+7999,"Otros trabajadores artesanales, no clasificados anteriormente",1,18.0,0.0,0.0,Not Exposed,0.14,7549,Not Exposed,igual,False,True,True
+9112,Trabajadores de apoyo en actividades ganaderas,2,17.0,0.0,0.0,Not Exposed,0.12,9212,Not Exposed,igual,False,True,True
+8134,Operadores de máquinas para el tratamiento de agua,1,17.0,0.0,0.0,Not Exposed,0.27,3132,Not Exposed,igual,False,True,True
+9999,Ocupaciones no especificadas,1,15.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+8331,"Conductores de transporte en vías férreas (tren, metro y tren ligero)",1,14.0,0.0,0.0,Not Exposed,0.2,8311,Not Exposed,igual,False,True,True
+2333,Alfabetizadores,1,14.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+8173,Operadores de máquinas en la elaboración de vidrio y productos de vidrio y similares,1,14.0,0.0,0.0,Not Exposed,0.195,8181|8183,Not Exposed|Not Exposed,igual,False,True,True
+9634,Cuidadores de autos por propina,1,13.0,0.0,0.0,Sin correspondencia CIUO / sin puntaje,,,,igual,False,True,True
+6227,Productores de carbón vegetal,1,13.0,0.0,0.0,Not Exposed,0.12,6340|6210,Not Exposed|Not Exposed,igual,True,True,True
+7518,Trabajadores en la elaboración de productos de,1,12.0,0.0,0.0,Not Exposed,0.155,7512|7516,Not Exposed|Not Exposed,cambia,True,True,True
+6112,Trabajadores en el cultivo de hortalizas y verduras,1,10.0,0.0,0.0,Not Exposed,0.157,6114|6310|6112,Not Exposed|Not Exposed|Not Exposed,igual,False,True,True
+9213,Ayudantes de dinamiteros y de buzos en perfora-,1,10.0,0.0,0.0,Not Exposed,0.11,9311,Not Exposed,nueva_aprox_subgrupo,False,True,True
+7214,Montadores de estructuras metálicas,1,6.0,0.0,0.0,Not Exposed,0.12,7214|7215,Not Exposed|Not Exposed,igual,False,True,True
